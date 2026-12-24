@@ -1,0 +1,21 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Pulse chart</title><style>body{margin:0;font:14px/1.6 -apple-system,"Segoe UI",Roboto,"Noto Naskh Arabic",Tahoma,sans-serif;color:#16181d;background:#fff}
+.w{padding:12px 14px}h1{font-size:17px;margin:0 0 2px}.k{color:#0f766e;font-weight:700}.f{font-size:12px;color:#6b7280;display:flex;justify-content:space-between;gap:8px}
+a{color:#0f766e}</style></head><body><div class="w" id="w">…</div><script>
+var q=new URLSearchParams(location.search),c=(q.get('c')||'KWT').toUpperCase(),i=q.get('i')||'gdp-per-capita',l=q.get('l')==='en'?'en':'ar';
+document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
+function f(v,u){var d=(u==='usd'||u==='m3')?0:1;var s=Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});return (v<0?'−':'')+s+(u==='%'?'%':'')}
+fetch('../data/json/'+i+'.json').then(function(r){return r.json()}).then(function(d){
+ var x=d.countries[c],w=d.countries.WLD;if(!x){document.getElementById('w').textContent='—';return}
+ var s=x.series,ys=Object.keys(s).map(Number).sort(),wy=w?Object.keys(w.series).map(Number):[],all=ys.concat(wy),y0=Math.min.apply(0,all),y1=Math.max.apply(0,all);
+ var vals=Object.values(s).concat(w?Object.values(w.series):[]),lo=Math.min(0,Math.min.apply(0,vals)),hi=Math.max.apply(0,vals)||1;
+ var W=600,H=230,L=50,R=12,T=10,B=24,X=function(y){return L+(y-y0)/((y1-y0)||1)*(W-L-R)},Y=function(v){return T+(hi-v)/((hi-lo)||1)*(H-T-B)};
+ function pl(ser,col,dash){return '<polyline fill="none" stroke="'+col+'" stroke-width="'+(dash?2:3)+'" '+(dash?'stroke-dasharray="6 5"':'')+' points="'+Object.keys(ser).map(Number).sort().map(function(y){return X(y).toFixed(1)+','+Y(ser[y]).toFixed(1)}).join(' ')+'"/>'}
+ var g='';for(var k=0;k<5;k++){var v=lo+(hi-lo)*k/4;g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="#eee"/><text x="'+(L-5)+'" y="'+(Y(v)+4)+'" text-anchor="end" font-size="10" fill="#6b7280">'+f(v,d.unit)+'</text>'}
+ [y0,Math.round((y0+y1)/2),y1].forEach(function(y){g+='<text x="'+X(y)+'" y="'+(H-6)+'" text-anchor="middle" font-size="10" fill="#6b7280">'+y+'</text>'});
+ if(w)g+=pl(w.series,'#b8862b',1);g+=pl(s,'#0f766e');var ly=ys[ys.length-1];
+ var lab=l==='ar'?d.label_ar:d.label_en,nm=x[l],page='https://factpulselive.github.io/factpulselive/data/'+l+'/'+c.toLowerCase()+'/'+i+'/';
+ document.getElementById('w').innerHTML='<h1>'+lab+' · '+nm+'</h1><div><span class="k">'+f(s[ly],d.unit)+'</span> ('+ly+')</div>'+
+ '<svg viewBox="0 0 '+W+' '+H+'" style="direction:ltr;width:100%;height:auto">'+g+'</svg>'+
+ '<div class="f"><span>'+(l==='ar'?'المصدر: البنك الدولي':'Source: World Bank')+' · '+(w?(l==='ar'?'المتقطع: العالم':'dashed: world'):'')+'</span><a href="'+page+'" target="_blank" rel="noopener">Pulse</a></div>';
+});</script></body></html>
