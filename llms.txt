@@ -1,0 +1,32 @@
+# Pulse — World Bank data in Arabic and English
+
+> Country rankings, trends and Gulf comparisons built only from the World Bank's World Development Indicators. Every page shows the latest reported value, the world rank for one common year, yearly values and the indicator code. Licence of the underlying data: CC BY 4.0 (World Bank).
+
+Cite as: World Bank, World Development Indicators: <indicator> (<code>), via Pulse.
+
+## Indicators (world ranking pages)
+- [Annual inflation — 2025](https://factpulselive.github.io/factpulselive/data/en/inflation/): 139 countries ranked; Arabic: https://factpulselive.github.io/factpulselive/data/ar/inflation/ ; JSON: https://factpulselive.github.io/factpulselive/data/json/inflation.json
+- [GDP per capita — 2025](https://factpulselive.github.io/factpulselive/data/en/gdp-per-capita/): 153 countries ranked; Arabic: https://factpulselive.github.io/factpulselive/data/ar/gdp-per-capita/ ; JSON: https://factpulselive.github.io/factpulselive/data/json/gdp-per-capita.json
+- [Youth unemployment (ages 15-24) — 2025](https://factpulselive.github.io/factpulselive/data/en/youth-unemployment/): 154 countries ranked; Arabic: https://factpulselive.github.io/factpulselive/data/ar/youth-unemployment/ ; JSON: https://factpulselive.github.io/factpulselive/data/json/youth-unemployment.json
+- [Women's labour-force participation — 2025](https://factpulselive.github.io/factpulselive/data/en/women-labour-force/): 154 countries ranked; Arabic: https://factpulselive.github.io/factpulselive/data/ar/women-labour-force/ ; JSON: https://factpulselive.github.io/factpulselive/data/json/women-labour-force.json
+- [Urban population share — 2025](https://factpulselive.github.io/factpulselive/data/en/urban-population/): 160 countries ranked; Arabic: https://factpulselive.github.io/factpulselive/data/ar/urban-population/ ; JSON: https://factpulselive.github.io/factpulselive/data/json/urban-population.json
+- [Population aged 65+ — 2025](https://factpulselive.github.io/factpulselive/data/en/population-65-plus/): 160 countries ranked; Arabic: https://factpulselive.github.io/factpulselive/data/ar/population-65-plus/ ; JSON: https://factpulselive.github.io/factpulselive/data/json/population-65-plus.json
+- [Fertility rate (births per woman) — 2024](https://factpulselive.github.io/factpulselive/data/en/fertility-rate/): 160 countries ranked; Arabic: https://factpulselive.github.io/factpulselive/data/ar/fertility-rate/ ; JSON: https://factpulselive.github.io/factpulselive/data/json/fertility-rate.json
+- [Life expectancy at birth — 2024](https://factpulselive.github.io/factpulselive/data/en/life-expectancy/): 160 countries ranked; Arabic: https://factpulselive.github.io/factpulselive/data/ar/life-expectancy/ ; JSON: https://factpulselive.github.io/factpulselive/data/json/life-expectancy.json
+- [Health spending (% of GDP) — 2023](https://factpulselive.github.io/factpulselive/data/en/health-spending/): 155 countries ranked; Arabic: https://factpulselive.github.io/factpulselive/data/ar/health-spending/ ; JSON: https://factpulselive.github.io/factpulselive/data/json/health-spending.json
+- [Internet users — 2024](https://factpulselive.github.io/factpulselive/data/en/internet-users/): 147 countries ranked; Arabic: https://factpulselive.github.io/factpulselive/data/ar/internet-users/ ; JSON: https://factpulselive.github.io/factpulselive/data/json/internet-users.json
+- [R&D spending (% of GDP) — 2023](https://factpulselive.github.io/factpulselive/data/en/research-spending/): 79 countries ranked; Arabic: https://factpulselive.github.io/factpulselive/data/ar/research-spending/ ; JSON: https://factpulselive.github.io/factpulselive/data/json/research-spending.json
+- [Tertiary enrolment (gross) — 2024](https://factpulselive.github.io/factpulselive/data/en/university-enrolment/): 105 countries ranked; Arabic: https://factpulselive.github.io/factpulselive/data/ar/university-enrolment/ ; JSON: https://factpulselive.github.io/factpulselive/data/json/university-enrolment.json
+- [CO2 emissions per person (tonnes) — 2024](https://factpulselive.github.io/factpulselive/data/en/co2-per-person/): 156 countries ranked; Arabic: https://factpulselive.github.io/factpulselive/data/ar/co2-per-person/ ; JSON: https://factpulselive.github.io/factpulselive/data/json/co2-per-person.json
+- [Renewables share of electricity — 2021](https://factpulselive.github.io/factpulselive/data/en/renewable-electricity/): 157 countries ranked; Arabic: https://factpulselive.github.io/factpulselive/data/ar/renewable-electricity/ ; JSON: https://factpulselive.github.io/factpulselive/data/json/renewable-electricity.json
+- [Renewable freshwater per person (m3) — 2022](https://factpulselive.github.io/factpulselive/data/en/water-per-person/): 156 countries ranked; Arabic: https://factpulselive.github.io/factpulselive/data/ar/water-per-person/ ; JSON: https://factpulselive.github.io/factpulselive/data/json/water-per-person.json
+- [Trade (% of GDP) — 2025](https://factpulselive.github.io/factpulselive/data/en/trade-share/): 136 countries ranked; Arabic: https://factpulselive.github.io/factpulselive/data/ar/trade-share/ ; JSON: https://factpulselive.github.io/factpulselive/data/json/trade-share.json
+
+## Country pages
+- Pattern: https://factpulselive.github.io/factpulselive/data/<lang>/<iso3 lowercase>/<indicator-slug>/ (lang = ar or en), e.g. https://factpulselive.github.io/factpulselive/data/en/kwt/life-expectancy/
+- Sitemap: https://factpulselive.github.io/factpulselive/data/sitemap.xml
+
+## Optional
+- [Arabic home](https://factpulselive.github.io/factpulselive/data/ar/)
+- [English home](https://factpulselive.github.io/factpulselive/data/en/)
+- [Data quiz](https://factpulselive.github.io/factpulselive/quiz/en/)
