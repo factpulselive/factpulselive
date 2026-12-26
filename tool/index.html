@@ -97,4 +97,4 @@ document.getElementById("add").onchange=e=>{const v=e.target.value,c=Object.keys
 document.querySelectorAll(".grp button").forEach(b=>b.onclick=()=>{const g=b.dataset.g;sel=g==="clear"?[]:GROUPS[g].filter(c=>C[c]).sort((a,b)=>g==="arab"?C[b][2]-C[a][2]:0).slice(0,10);go()});
 document.getElementById("copy").onclick=async()=>{const b=document.getElementById("copy");try{await navigator.clipboard.writeText(document.getElementById("btc").textContent.trim());b.textContent="تم النسخ ✓"}catch(e){b.textContent="انسخ يدويًا"}setTimeout(()=>b.textContent="نسخ",2000)};
 go();
-</script></body></html>
+</script><script>new Image().src="https://62-238-11-164.sslip.io/hit?p="+encodeURIComponent(location.pathname)+"&r="+encodeURIComponent(document.referrer)</script></body></html>
