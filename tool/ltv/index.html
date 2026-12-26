@@ -1,0 +1,49 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة قيمة العميل مقابل تكلفته · LTV vs CAC Calculator · FactPulse Live</title>
+<meta name="description" content="أداة مجانية: احسب قيمة العميل على مدى علاقته بك (LTV) مقابل تكلفة اكتسابه (CAC)، وفترة استرداد التكلفة. Free LTV:CAC and payback calculator for stores and services.">
+<link rel="canonical" href="https://factpulselive.github.io/factpulselive/tool/ltv/">
+<style>
+body{font-family:-apple-system,"Segoe UI",Tahoma,sans-serif;background:#f8f4ec;color:#16181d;margin:0;padding:22px;max-width:860px;margin-inline:auto;line-height:1.7}
+h1{font-size:26px;margin:4px 0}.en{direction:ltr;text-align:left;color:#6b6457;font-size:14px}.sub{color:#6b6457;font-size:14px}
+.card{background:#fff;border-radius:16px;padding:18px;box-shadow:0 6px 18px #3a2f1a12;margin:14px 0}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+label{display:block;font-size:14px;font-weight:600}label small{display:block;font-weight:400;color:#7a7266;direction:ltr;text-align:left}
+input{width:100%;box-sizing:border-box;font:inherit;padding:9px 11px;border:1px solid #d9cfbb;border-radius:10px;margin-top:4px;direction:ltr;text-align:left}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.k{background:#16181d;color:#fff;border-radius:14px;padding:14px}
+.k small{color:#f6c343;font-size:13px}.k b{display:block;font-size:30px;direction:ltr;text-align:right;margin-top:4px}
+#verdict{font-size:17px;font-weight:700;padding:12px 14px;border-radius:12px;margin-top:12px}.ok{background:#1e7a5022;color:#14583a}.mid{background:#f6c34333;color:#7a5a00}.bad{background:#b3243c22;color:#8a1328}
+.cta{display:inline-block;background:#16181d;color:#fff;text-decoration:none;padding:11px 18px;border-radius:12px;font-weight:700;margin-top:8px}
+.note{font-size:13px;color:#6b6457}a{color:#0b6e4f}
+</style></head><body>
+<div class="sub"><a href="https://factpulselive.github.io/factpulselive/">FactPulse Live</a> · أداة مجانية / Free tool</div>
+<h1>حاسبة قيمة العميل مقابل تكلفة اكتسابه</h1>
+<div class="en">LTV vs CAC calculator: is each new customer worth what you pay to get them?</div>
+<div class="card"><div class="g">
+<label>متوسط قيمة الطلب<small>Average order value</small><input id="aov" type="number" min="0" step="any" value="25"></label>
+<label>عدد الطلبات للعميل في السنة<small>Orders per customer per year</small><input id="freq" type="number" min="0" step="any" value="4"></label>
+<label>هامش الربح الإجمالي %<small>Gross margin %</small><input id="margin" type="number" min="0" max="100" step="any" value="40"></label>
+<label>متوسط بقاء العميل (سنوات)<small>Average customer lifetime (years)</small><input id="life" type="number" min="0" step="any" value="2"></label>
+<label>تكلفة اكتساب العميل (إعلانات ÷ عملاء جدد)<small>Customer acquisition cost (ad spend ÷ new customers)</small><input id="cac" type="number" min="0" step="any" value="30"></label>
+</div></div>
+<div class="card"><div class="out">
+<div class="k"><small>قيمة العميل (ربح) · LTV</small><b id="ltv">—</b></div>
+<div class="k"><small>النسبة · LTV : CAC</small><b id="ratio">—</b></div>
+<div class="k"><small>استرداد التكلفة بالأشهر · Payback (months)</small><b id="pay">—</b></div>
+</div><div id="verdict"></div>
+<p class="note">الحساب: قيمة الطلب × عدد الطلبات سنويًا × هامش الربح × سنوات البقاء. فترة الاسترداد = تكلفة الاكتساب ÷ الربح الشهري من العميل.
+القراءة الشائعة لدى المستثمرين أن نسبة 3 إلى 1 أو أعلى صحية، وهي قاعدة تقريبية لا قانون؛ تختلف حسب القطاع وسرعة نموه. الأرقام لا تغادر جهازك.</p>
+<p class="note en">Formula: order value × orders/year × margin × lifetime years. Payback = CAC ÷ monthly gross profit per customer. A 3:1 ratio is a common rule of thumb, not a law. Nothing you type leaves your device.</p></div>
+<div class="card"><b>تريد الأرقام الحقيقية لسوقك؟</b> نعدّ لك تقريرًا من بيانات رسمية عن السوق والدول التي تبيع فيها، بالعربية، مع مراجع لكل رقم.
+<div class="en">Want official numbers for your market? We prepare a sourced Arabic/English data report.</div>
+<a class="cta" href="https://factpulselive.github.io/factpulselive/order/">اطلب تقريرك · Order a report</a></div>
+<script>
+const $=id=>document.getElementById(id),n=v=>Math.max(0,parseFloat($(v).value)||0),f=v=>v.toLocaleString("en",{maximumFractionDigits:v<10?2:0});
+function calc(){const yearly=n("aov")*n("freq")*n("margin")/100,ltv=yearly*n("life"),cac=n("cac"),r=cac?ltv/cac:0,pay=yearly?cac/(yearly/12):Infinity;
+ $("ltv").textContent=f(ltv);$("ratio").textContent=cac?f(r)+" : 1":"—";$("pay").textContent=isFinite(pay)?f(pay):"—";
+ const v=$("verdict");if(!cac||!ltv){v.className="";v.textContent="";return}
+ if(r>=3){v.className="ok";v.innerHTML="صحي: كل عميل يعيد أكثر من ثلاثة أضعاف تكلفته — مساحة للتوسع في الإعلان.<div class=\"en\" style=\"font-weight:400\">Healthy: room to scale acquisition.</div>"}
+ else if(r>=1){v.className="mid";v.innerHTML="ضيق: تسترد تكلفتك لكن الهامش رقيق — حسّن الاحتفاظ بالعميل أو خفّض تكلفة الاكتساب.<div class=\"en\" style=\"font-weight:400\">Tight: improve retention or lower CAC.</div>"}
+ else{v.className="bad";v.innerHTML="خاسر: كل عميل جديد يكلّف أكثر مما يعيد — راجع الاستهداف أو السعر قبل زيادة الإنفاق.<div class=\"en\" style=\"font-weight:400\">Losing: each customer costs more than they return.</div>"}}
+document.querySelectorAll("input").forEach(i=>i.addEventListener("input",calc));calc();
+</script></body></html>
