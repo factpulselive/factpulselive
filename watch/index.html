@@ -1,146 +1,138 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-tone="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'sha256-sDV0HxjOwkn3zBmRdKSi2XaL95VPkAb5lmg7uHPupP4='; script-src 'sha256-HO/rj9mO924v50UV9E1Vct9Avfr7eDZ2UDHHmUg+RJA='; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https://62-238-11-164.sslip.io; media-src 'self'; style-src 'sha256-teq0TZnbiK0N2p4tvtVXq3Gycf925gV/R78UNBZMYi4='; script-src 'sha256-pVE1cp74gMEw9wCxlPpITESXV0HKlmCnP074v+ziE4U='; connect-src https://62-238-11-164.sslip.io; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>شاهد Pulse — بيانات العالم بالفيديو، بلا حساب</title>
-<meta name="description" content="كل ريلز ومنشورات وألغاز Pulse من بيانات البنك الدولي الرسمية، تُشاهد في المتصفح بلا إنستغرام ولا X ولا أي حساب. Every Pulse reel, post and puzzle, no account needed.">
+<meta name="description" content="ريلز ومنشورات وألغاز Pulse من بيانات البنك الدولي الرسمية، تُشاهد في المتصفح بلا إنستغرام ولا X ولا أي حساب. Every Pulse reel, post and puzzle, no account needed.">
 <link rel="canonical" href="https://factpulselive.github.io/factpulselive/watch/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://factpulselive.github.io/factpulselive/watch/">
-<meta property="og:title" content="شاهد Pulse · Watch Pulse"><meta property="og:description" content="بيانات العالم بالفيديو، بلا حساب · World data in short videos, no account needed">
+<meta property="og:title" content="شاهد Pulse · Watch Pulse"><meta property="og:description" content="بيانات العالم بالفيديو، بلا حساب · World data in short films, no account needed">
 <meta property="og:image" content="https://factpulselive.github.io/factpulselive/watch/m/a5dbacb704/poster.jpg"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#061417">
+<meta name="theme-color" content="#1c0a0f">
 <style>
-:root{color-scheme:dark;--bg:#061417;--bg2:#0b2226;--ink:#f3ecdf;--mute:#a9bcb7;--teal:#2ad1b4;--coral:#ff6b4a;--line:#17363a}
+@property --a1{syntax:'<color>';inherits:true;initial-value:#0b2a2e}
+@property --a2{syntax:'<color>';inherits:true;initial-value:#2ad1b4}
+@property --bg{syntax:'<color>';inherits:true;initial-value:#05080a}
+@property --ink{syntax:'<color>';inherits:true;initial-value:#f4efe6}
+@property --mute{syntax:'<color>';inherits:true;initial-value:#b9c2c0}
+:root{color-scheme:dark;--bg:#05080a;--ink:#f4efe6;--mute:#b9c2c0;--line:color-mix(in srgb,var(--ink) 14%,transparent);--card:color-mix(in srgb,var(--ink) 6%,transparent);
+ transition:--a1 1.4s ease,--a2 1.4s ease,--bg .45s ease,--ink .3s ease,--mute .3s ease}
+:root[data-tone=light]{color-scheme:light;--bg:#f6f1e7;--ink:#121518;--mute:#4d5558}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:70px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "SF Arabic","Geeza Pro","Segoe UI","Noto Naskh Arabic",Tahoma,system-ui,sans-serif;overflow-x:clip}
-a{color:var(--teal)}
-h1,h2{line-height:1.12;margin:0}
-h1{font-size:clamp(32px,6vw,58px);font-weight:800}
-h2{font-size:clamp(22px,3vw,30px);font-weight:800}
-.en{direction:ltr;unicode-bidi:isolate;text-align:left;font-family:"SF Pro Text","Segoe UI",system-ui,sans-serif}
-header{position:relative;padding:clamp(28px,6vw,72px) max(5vw,16px) clamp(24px,4vw,48px);background:radial-gradient(90% 120% at 80% 0%,#12464a 0%,var(--bg) 62%);border-bottom:1px solid var(--line)}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:clamp(24px,5vw,56px);flex-wrap:wrap}
-.brand{font:800 20px/1 system-ui,sans-serif;color:var(--ink);text-decoration:none;display:flex;gap:10px;align-items:center}
-.dot{width:12px;height:12px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 6px rgba(255,107,74,.18)}
-.top nav a{color:var(--mute);text-decoration:none;padding:10px 12px;border-radius:999px;font-size:15px}
-.top nav a:hover,.top nav a:focus-visible{color:var(--ink);background:var(--bg2)}
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,56px);align-items:center;max-width:1240px;margin:auto}
-.hero p{color:#d4e2de;font-size:clamp(16px,1.8vw,19px);max-width:56ch;margin:14px 0 0}
-.hero p.en{color:var(--mute);font-size:15px}
-.feat{justify-self:center;width:min(100%,360px)}
-.phone{position:relative;aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 40px 80px -30px #000,0 0 0 8px #0d2a2e}
+html{scroll-behavior:smooth;scroll-padding-top:72px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "SF Arabic","Geeza Pro","Segoe UI","Noto Naskh Arabic",Tahoma,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.en{direction:ltr;unicode-bidi:isolate;text-align:left;font-family:"SF Pro Display","Segoe UI",system-ui,sans-serif}
+#amb{position:fixed;inset:0;z-index:-2;background:radial-gradient(60% 50% at 78% 18%,color-mix(in srgb,var(--a2) 42%,transparent),transparent 70%),radial-gradient(70% 60% at 12% 88%,color-mix(in srgb,var(--a2) 22%,transparent),transparent 70%),linear-gradient(160deg,var(--a1),var(--bg) 70%)}
+#grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(4vw,16px);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);background:color-mix(in srgb,var(--bg) 62%,transparent);border-bottom:1px solid var(--line)}
+.brand{display:flex;gap:10px;align-items:center;font:800 21px/1 system-ui,sans-serif;text-decoration:none;letter-spacing:-.01em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--a2);box-shadow:0 0 0 5px color-mix(in srgb,var(--a2) 25%,transparent),0 0 24px var(--a2)}
+.top nav{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.top nav a{padding:9px 13px;border-radius:999px;text-decoration:none;font-size:15px;color:var(--mute)}
+.top nav a:hover,.top nav a:focus-visible{color:var(--ink);background:var(--card)}
+.top nav a.cta{background:var(--ink);color:var(--bg);font-weight:700}
+.hero{min-height:calc(100svh - 64px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:clamp(24px,5vw,72px);padding:clamp(28px,5vw,64px) max(5vw,16px);max-width:1320px;margin:auto}
+.kick{display:inline-flex;gap:10px;align-items:center;font-size:15px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 10px;background:var(--card)}
+.kick b{width:8px;height:8px;border-radius:50%;background:#ff4d3d;box-shadow:0 0 12px #ff4d3d}
+h1{font-size:clamp(40px,7.2vw,96px);line-height:1.02;margin:22px 0 0;font-weight:900;letter-spacing:-.01em}
+h1 span{display:block;background:linear-gradient(90deg,var(--ink),color-mix(in srgb,var(--a2) 70%,var(--ink)));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:clamp(17px,1.9vw,21px);color:var(--mute);max-width:52ch;margin:22px 0 0}
+.lede.en{font-size:16px;margin-top:10px}
+.stats{display:flex;gap:clamp(18px,3vw,40px);margin-top:34px;flex-wrap:wrap}
+.stats div b{display:block;font:800 clamp(30px,3.6vw,46px)/1 "SF Pro Display",system-ui,sans-serif;color:var(--ink);direction:ltr;text-align:right}
+.stats div span{font-size:14px;color:var(--mute)}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:700 16px/1 inherit;text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.btn.p{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--a2);outline-offset:3px}
+.stage{position:relative;justify-self:center;width:min(100%,400px)}
+.stage::before{content:"";position:absolute;inset:8% -14%;background:var(--a2);filter:blur(80px);opacity:.45;border-radius:50%;z-index:-1}
+.phone{aspect-ratio:9/16;border-radius:34px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 0 0 10px rgba(0,0,0,.55),0 60px 120px -40px #000}
 .phone video,.phone img{width:100%;height:100%;object-fit:cover;display:block}
-.facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-.facts span{border:1px solid var(--line);background:rgba(11,34,38,.7);padding:8px 14px;border-radius:999px;font-size:14px;color:#d4e2de}
-main{max-width:1240px;margin:auto;padding:clamp(20px,4vw,48px) max(5vw,16px)}
-.bar{position:sticky;top:0;z-index:4;background:rgba(6,20,23,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.chips{display:flex;gap:8px;overflow-x:auto;max-width:1240px;margin:auto;padding:10px max(5vw,16px);scrollbar-width:none}
-.chips button{flex:none;font:inherit;font-size:15px;color:var(--mute);background:transparent;border:1px solid var(--line);border-radius:999px;padding:0 18px;min-height:44px;cursor:pointer}
-.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.chips button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:clamp(16px,2.4vw,28px);margin-top:22px}
-article{background:var(--bg2);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
-article[hidden]{display:none}
-.media{position:relative;background:#000}
-.media.v{aspect-ratio:9/16}
-.media video{width:100%;height:100%;object-fit:cover;display:block}
+.scene{position:relative;max-width:1320px;margin:auto;padding:clamp(48px,9vh,110px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,80px);align-items:center;border-top:1px solid var(--line)}
+.scene:nth-of-type(even){grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+.scene:nth-of-type(even) .shot{order:2}
+.shot{position:relative;justify-self:center;width:min(100%,420px)}
+.shot.wide{width:min(100%,560px)}
+.shot::before{content:"";position:absolute;inset:10% -10%;background:var(--a2);filter:blur(70px);opacity:.32;border-radius:50%;z-index:-1}
+.frame{border-radius:28px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 50px 100px -40px #000}
+.frame video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block}
 .car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;direction:ltr}
+.car::-webkit-scrollbar{display:none}
 .car img{flex:0 0 100%;width:100%;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start;display:block}
-.count{position:absolute;top:12px;left:12px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;padding:4px 10px;border-radius:999px;direction:ltr}
-.tag{position:absolute;top:12px;right:12px;background:var(--coral);color:#140a06;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px}
-.tag.r{background:var(--teal)}
-.body{padding:16px 18px 18px;display:grid;gap:8px}
-.body time{color:var(--mute);font-size:13px}
-.cap{white-space:pre-line;margin:0;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
-details{border-top:1px solid var(--line);padding-top:8px}
-summary{cursor:pointer;color:var(--teal);font-size:14px;min-height:32px;display:flex;align-items:center}
-details .full{white-space:pre-line;margin:8px 0 0;font-size:15px;color:#d4e2de}
-.hint{font-size:14px;color:var(--mute);margin:0}
-footer{border-top:1px solid var(--line);padding:28px max(5vw,16px) 40px;color:var(--mute);font-size:14px}
-footer .wrap{max-width:1240px;margin:auto;display:grid;gap:10px}
-footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.feat{width:min(78%,320px)}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
-</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "شاهد Pulse · Watch Pulse", "url": "https://factpulselive.github.io/factpulselive/watch/", "inLanguage": ["ar", "en"], "hasPart": [{"@type": "VideoObject", "name": "هل تضيق فجوة العمر المتوقع بين الإمارات والعالم؟", "description": "هل تضيق فجوة العمر المتوقع بين الإمارات والعالم؟\n\nمتوسط العمر المتوقع عند الولادة في الإمارات: 81.7 سنة في 2009 مقابل 83.1 سنة في 2024.\nالمتوسط العالمي: 70.4 سنة ثم 73.5 سنة.\n\nارتفع متوسط العمر المتوقع عند الولادة في الإمارات وبقي أعلى من المتوسط العالمي، لكن المتوسط العالمي زاد بمقدار أكبر خلال الف", "uploadDate": "2026-12-27", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/a5dbacb704/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/a5dbacb704/v.mp4"}, {"@type": "VideoObject", "name": "كيف ترتبط اقتصادات المنطقة بالأسواق العالمية؟", "description": "كيف ترتبط اقتصادات المنطقة بالأسواق العالمية؟\n\nالتجارة من الناتج المحلي في 2024:\nالإمارات: 200.5%\nالبحرين: 157.5%\nعُمان: 114.7%\nالكويت: 94.0%\nالسعودية: 56.4%\nالمتوسط العالمي: 57.4%\n\nتتخطى غالبية دول المنطقة المعدل العالمي في نسبة تجارة السلع والخدمات إلى الناتج المحلي، فيما تحاذي السعودية ذلك المستو", "uploadDate": "2026-12-27", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/3e9878d502/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/3e9878d502/v.mp4"}, {"@type": "VideoObject", "name": "أين ارتفعت الأسعار في البحرين وأين تراجعت؟", "description": "أين ارتفعت الأسعار في البحرين وأين تراجعت؟\n\nالتضخم السنوي في البحرين (أكتوبر 2026 مقارنة بالشهر نفسه من العام السابق): 4.0%\nالنقل: +14.4%\nالغذاء والمشروبات: +9.4%\nالترفيه والثقافة: +4.2%\nالمطاعم والفنادق: +1.4%\nسلع وخدمات أخرى: +0.2%\nالاتصالات: +0.2%\nالتعليم: 0.0%\nالصحة: −0.3%\nالأثاث والصيانة: −0.3%", "uploadDate": "2026-12-26", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/3c6aa44bf9/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/3c6aa44bf9/v.mp4"}, {"@type": "VideoObject", "name": "كيف تتفاوت فرص دخول الشباب لسوق العمل الخليجي؟", "description": "كيف تتفاوت فرص دخول الشباب لسوق العمل الخليجي؟\n\nبطالة الشباب (15–24 سنة) في 2025:\nالكويت: 15.1%\nعُمان: 13.9%\nالسعودية: 10.0%\nالإمارات: 6.5%\nالبحرين: 5.4%\nقطر: 0.6%\nالمتوسط العالمي: 13.4%\n\nتتجاوز بعض الدول المعدلات العالمية في نسب الباحثين عن عمل، بينما تنخفض هذه النسب بشكل كبير في أسواق أخرى، مما يظ", "uploadDate": "2026-12-26", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/b165271a57/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/b165271a57/v.mp4"}, {"@type": "VideoObject", "name": "سباق الدول | نصيب الفرد من الناتج المحلي — العالم من 2000 إلى 2025", "description": "سباق الدول | نصيب الفرد من الناتج المحلي — العالم من 2000 إلى 2025\nشاهد من يتقدّم ومن يتراجع 👀\n\n🏁 2000: الصدارة — اليابان (39,753$)\n🏆 2025: الصدارة — أيرلندا (124,328$)\n\n1. أيرلندا: 124,328$\n2. سويسرا: 114,829$\n3. سنغافورة: 98,814$\n4. النرويج: 94,594$\n5. الولايات المتحدة: 90,027$\nالأولى خليجيًا: قطر", "uploadDate": "2026-12-25", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/f2a352a338/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/f2a352a338/v.mp4"}, {"@type": "VideoObject", "name": "ترتيب الدول العربية | نصيب الفرد من الناتج المحلي — 2025", "description": "ترتيب الدول العربية | نصيب الفرد من الناتج المحلي — 2025\nمن الأعلى إلى الأدنى، والأولى في آخر الفيديو 👀\n\n1. قطر: 75,019$\n2. الإمارات: 53,365$\n3. السعودية: 34,445$\n4. الكويت: 32,312$\n5. البحرين: 30,541$\n6. عُمان: 19,970$\n7. لبنان: 6,305$\n\nالأعلى خليجيًا في القائمة: قطر\n\nقيم سنة 2025 لكل الدول، كما نش", "uploadDate": "2026-12-25", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/8250564abb/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/8250564abb/v.mp4"}, {"@type": "VideoObject", "name": "هل سيأخذ الذكاء وظيفتك؟ — الحلقة ١", "description": "هل سيأخذ الذكاء وظيفتك؟ — الحلقة ١\n\n• 142,393: تسريحًا أرجعته الشركات الأمريكية إلى الذكاء الاصطناعي في 2026 (بزيادة 160% عن 2025)\n• −41%: إجمالي التسريحات المعلنة في أمريكا (يناير–نوفمبر 2026) (مقارنة بالفترة نفسها من 2025)\n• 21%: حصة الذكاء الاصطناعي من كل التسريحات المعلنة هذا العام (السبب الأشهر", "uploadDate": "2026-12-25", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/776e31b969/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/776e31b969/v.mp4"}, {"@type": "VideoObject", "name": "كيف اتسع فارق استخدام الإنترنت بين السعودية والمتوسط العالمي؟", "description": "كيف اتسع فارق استخدام الإنترنت بين السعودية والمتوسط العالمي؟\n\nمستخدمو الإنترنت في السعودية: 38.0% في 2009 مقابل 100.0% في 2024.\nالمتوسط العالمي: 25.5% ثم 72.3%.\n\nارتفعت نسبة مستخدمي الإنترنت في السعودية وفي العالم معًا بين بداية الفترة ونهايتها. وكانت النسبة السعودية أعلى من المتوسط العالمي في البد", "uploadDate": "2026-12-24", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/5a830fb5b1/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/5a830fb5b1/v.mp4"}, {"@type": "VideoObject", "name": "These observations describe the indicator, but do not establish what caused its change.", "description": "These observations describe the indicator, but do not establish what caused its change.\n\n• UAE 9% (2025)\n• World: from 4.4% in 2020 to 25% in 2025\n• Primary source linked at the end of the thread.", "uploadDate": "2026-12-23", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/a3fa13d3d0/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/a3fa13d3d0/v.mp4"}, {"@type": "VideoObject", "name": "History does not repeat, but it explains the present.", "description": "History does not repeat, but it explains the present.\n\n• 1958 — Tokyo Tower, then the world's tallest freestanding tower, opened.\n• 1979 — Soviet–Afghan War: Soviet Union forces occupy Kabul, the Afghan capital.\n• 1947 — The transistor is first demonstrated at Bell Laboratories.\n• 1986 — Born: Beau ", "uploadDate": "2026-12-23", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/33971a754b/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/33971a754b/v.mp4"}, {"@type": "VideoObject", "name": "These observations describe the indicator, but do not establish what caused its change.", "description": "These observations describe the indicator, but do not establish what caused its change.\n\n• Oman 1% · Bahrain 0.9% · Kuwait 0.8% · Saudi Arabia 0.6% (2024)\n• World: from 4% in 2019 to 3.7% in 2024\n• Kuwait: from 0.9% in 2019 to 0.8% in 2024\n• Primary source linked at the end of the thread.", "uploadDate": "2026-12-23", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/53213924f5/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/53213924f5/v.mp4"}, {"@type": "VideoObject", "name": "تصف هذه البيانات المؤشر في الفترة المذكورة؛ ولا تثبت وحدها أسباب تغيره.", "description": "تصف هذه البيانات المؤشر في الفترة المذكورة؛ ولا تثبت وحدها أسباب تغيره.\n\n• قطر 110,136 دولار دولي · السعودية 63,051 دولار دولي · البحرين 60,670 دولار دولي · الكويت 48,254 دولار دولي (2025)\n• العالم: من 18,812 دولار دولي في 2020 إلى 21,914 دولار دولي في 2025\n• الكويت: من 49,373 دولار دولي في 2020 إلى", "uploadDate": "2026-12-23", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/b805da7c3e/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/b805da7c3e/v.mp4"}]}</script>
+.nav2{display:flex;justify-content:center;gap:8px;margin-top:14px}
+.nav2 button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
+.nav2 span{align-self:center;font-size:14px;color:var(--mute);min-width:52px;text-align:center;direction:ltr}
+.meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;color:var(--mute);font-size:14px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:var(--card);color:var(--ink);font-weight:600}
+.chip.z{background:var(--a2);color:#0a0a0a;border-color:transparent}
+.scene h2{font-size:clamp(28px,4vw,52px);line-height:1.1;margin:14px 0 0;font-weight:850;letter-spacing:-.005em}
+.cap{white-space:pre-line;color:var(--mute);margin:18px 0 0;max-width:60ch}
+details{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:600;color:var(--ink)}
+details p{white-space:pre-line;color:var(--mute);margin:8px 0 0}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.row button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px/1 inherit;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.row button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.row button b{font-weight:700;direction:ltr}
+.band{max-width:1320px;margin:auto;padding:clamp(56px,10vh,120px) max(5vw,16px);border-top:1px solid var(--line)}
+.puz{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:center}
+.puz h2,.join h2{font-size:clamp(30px,4.6vw,58px);line-height:1.06;margin:10px 0 0;font-weight:900}
+form{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+input[type=text],input[type=email]{flex:1 1 220px;min-height:56px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--bg) 70%,transparent);color:var(--ink);font:500 17px inherit;padding:0 22px}
+input::placeholder{color:var(--mute)}
+.say{margin-top:18px;min-height:28px;font-size:17px;color:var(--ink)}
+.say[data-s=wait]{color:var(--mute)}
+.hp{position:absolute;inset-inline-start:-9999px;width:1px;height:1px;overflow:hidden}
+.join{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:end}
+.join ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px;color:var(--mute)}
+.join li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--a2);margin-inline-end:12px;vertical-align:middle}
+.small{font-size:14px;color:var(--mute);margin-top:14px}
+footer{border-top:1px solid var(--line);padding:36px max(5vw,16px) 52px;color:var(--mute);font-size:14px}
+footer .w{max-width:1320px;margin:auto;display:grid;gap:12px}
+footer nav{display:flex;gap:8px 20px;flex-wrap:wrap}
+.reveal{animation:rise .9s cubic-bezier(.2,.7,.1,1) both}
+.reveal:nth-child(2){animation-delay:.12s}.reveal:nth-child(3){animation-delay:.24s}.reveal:nth-child(4){animation-delay:.36s}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+@media(max-width:860px){.hero,.scene,.scene:nth-of-type(even),.puz,.join{grid-template-columns:1fr}.scene:nth-of-type(even) .shot{order:0}.stage{width:min(82%,340px)}.top nav a:not(.cta){display:none}.hero{min-height:auto}}
+@media(prefers-reduced-motion:reduce){:root{transition:none}html{scroll-behavior:auto}.reveal{animation:none}}
+:root{--a1:#1c0a0f;--a2:#ff5a6e}.pimg{width:100%;display:block}.px{position:absolute;opacity:0}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "شاهد Pulse · Watch Pulse", "url": "https://factpulselive.github.io/factpulselive/watch/", "inLanguage": ["ar", "en"], "hasPart": [{"@type": "VideoObject", "name": "هل تضيق فجوة العمر المتوقع بين الإمارات والعالم؟", "description": "متوسط العمر المتوقع عند الولادة في الإمارات: 81.7 سنة في 2009 مقابل 83.1 سنة في 2024.\nالمتوسط العالمي: 70.4 سنة ثم 73.5 سنة.\nارتفع متوسط العمر المتوقع عند الولادة في الإمارات وبقي أعلى من المتوسط العالمي، لكن المتوسط العالمي زاد بمقدار أكبر خلال الفترة نفسها، فتقلّصت الفجوة بينهما ولم تختفِ.\nالمغزى:", "uploadDate": "2026-12-27", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/a5dbacb704/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/a5dbacb704/v.mp4"}, {"@type": "VideoObject", "name": "كيف ترتبط اقتصادات المنطقة بالأسواق العالمية؟", "description": "التجارة من الناتج المحلي في 2024:\nالإمارات: 200.5%\nالبحرين: 157.5%\nعُمان: 114.7%\nالكويت: 94.0%\nالسعودية: 56.4%\nالمتوسط العالمي: 57.4%\nتتخطى غالبية دول المنطقة المعدل العالمي في نسبة تجارة السلع والخدمات إلى الناتج المحلي، فيما تحاذي السعودية ذلك المستوى العام.\nالمغزى: قد تشير هذه الفوارق إلى تباين ف", "uploadDate": "2026-12-27", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/3e9878d502/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/3e9878d502/v.mp4"}, {"@type": "VideoObject", "name": "أين ارتفعت الأسعار في البحرين وأين تراجعت؟", "description": "التضخم السنوي في البحرين (أكتوبر 2026 مقارنة بالشهر نفسه من العام السابق): 4.0%\nالنقل: +14.4%\nالغذاء والمشروبات: +9.4%\nالترفيه والثقافة: +4.2%\nالمطاعم والفنادق: +1.4%\nسلع وخدمات أخرى: +0.2%\nالاتصالات: +0.2%\nالتعليم: 0.0%\nالصحة: −0.3%\nالأثاث والصيانة: −0.3%\nالسكن والمرافق: −0.9%\nالملابس والأحذية: −9.", "uploadDate": "2026-12-26", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/3c6aa44bf9/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/3c6aa44bf9/v.mp4"}, {"@type": "VideoObject", "name": "كيف تتفاوت فرص دخول الشباب لسوق العمل الخليجي؟", "description": "بطالة الشباب (15–24 سنة) في 2025:\nالكويت: 15.1%\nعُمان: 13.9%\nالسعودية: 10.0%\nالإمارات: 6.5%\nالبحرين: 5.4%\nقطر: 0.6%\nالمتوسط العالمي: 13.4%\nتتجاوز بعض الدول المعدلات العالمية في نسب الباحثين عن عمل، بينما تنخفض هذه النسب بشكل كبير في أسواق أخرى، مما يظهر تفاوتاً في استيعاب الكفاءات الشابة.\nالمغزى: ال", "uploadDate": "2026-12-26", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/b165271a57/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/b165271a57/v.mp4"}, {"@type": "VideoObject", "name": "سباق الدول | نصيب الفرد من الناتج المحلي — العالم من 2000 إلى 2025", "description": "شاهد من يتقدّم ومن يتراجع 👀\n🏁 2000: الصدارة — اليابان (39,753$)\n🏆 2025: الصدارة — أيرلندا (124,328$)\n1. أيرلندا: 124,328$\n2. سويسرا: 114,829$\n3. سنغافورة: 98,814$\n4. النرويج: 94,594$\n5. الولايات المتحدة: 90,027$\nالأولى خليجيًا: قطر — المرتبة 7 من 153\nالكويت: من 19,296$ في 2000 إلى 32,312$ في 2025 — ", "uploadDate": "2026-12-25", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/f2a352a338/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/f2a352a338/v.mp4"}, {"@type": "VideoObject", "name": "ترتيب الدول العربية | نصيب الفرد من الناتج المحلي — 2025", "description": "من الأعلى إلى الأدنى، والأولى في آخر الفيديو 👀\n1. قطر: 75,019$\n2. الإمارات: 53,365$\n3. السعودية: 34,445$\n4. الكويت: 32,312$\n5. البحرين: 30,541$\n6. عُمان: 19,970$\n7. لبنان: 6,305$\nالأعلى خليجيًا في القائمة: قطر\nقيم سنة 2025 لكل الدول، كما نشرها البنك الدولي. الدول التي يزيد سكانها على مليون نسمة.\nالم", "uploadDate": "2026-12-25", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/8250564abb/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/8250564abb/v.mp4"}, {"@type": "VideoObject", "name": "هل سيأخذ الذكاء وظيفتك؟ — الحلقة ١", "description": "• 142,393: تسريحًا أرجعته الشركات الأمريكية إلى الذكاء الاصطناعي في 2026 (بزيادة 160% عن 2025)\n• −41%: إجمالي التسريحات المعلنة في أمريكا (يناير–نوفمبر 2026) (مقارنة بالفترة نفسها من 2025)\n• 21%: حصة الذكاء الاصطناعي من كل التسريحات المعلنة هذا العام (السبب الأشهر… لا الأكبر)\n• 52M وظيفة قد تختفي / ", "uploadDate": "2026-12-25", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/776e31b969/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/776e31b969/v.mp4"}, {"@type": "VideoObject", "name": "كيف اتسع فارق استخدام الإنترنت بين السعودية والمتوسط العالمي؟", "description": "مستخدمو الإنترنت في السعودية: 38.0% في 2009 مقابل 100.0% في 2024.\nالمتوسط العالمي: 25.5% ثم 72.3%.\nارتفعت نسبة مستخدمي الإنترنت في السعودية وفي العالم معًا بين بداية الفترة ونهايتها. وكانت النسبة السعودية أعلى من المتوسط العالمي في البداية، ثم أصبح الفارق بينهما أوسع في النهاية.\nالمغزى: الاتجاه صاعد", "uploadDate": "2026-12-24", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/5a830fb5b1/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/5a830fb5b1/v.mp4"}, {"@type": "VideoObject", "name": "These observations describe the indicator, but do not establish what caused its change.", "description": "• UAE 9% (2025)\n• World: from 4.4% in 2020 to 25% in 2025\n• Primary source linked at the end of the thread.", "uploadDate": "2026-12-23", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/a3fa13d3d0/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/a3fa13d3d0/v.mp4"}, {"@type": "VideoObject", "name": "History does not repeat, but it explains the present.", "description": "• 1958 — Tokyo Tower, then the world's tallest freestanding tower, opened.\n• 1979 — Soviet–Afghan War: Soviet Union forces occupy Kabul, the Afghan capital.\n• 1947 — The transistor is first demonstrated at Bell Laboratories.\n• 1986 — Born: Beau Champion, Australian rugby league player\n• Source: Wiki", "uploadDate": "2026-12-23", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/33971a754b/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/33971a754b/v.mp4"}, {"@type": "VideoObject", "name": "These observations describe the indicator, but do not establish what caused its change.", "description": "• Oman 1% · Bahrain 0.9% · Kuwait 0.8% · Saudi Arabia 0.6% (2024)\n• World: from 4% in 2019 to 3.7% in 2024\n• Kuwait: from 0.9% in 2019 to 0.8% in 2024\n• Primary source linked at the end of the thread.", "uploadDate": "2026-12-23", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/53213924f5/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/53213924f5/v.mp4"}, {"@type": "VideoObject", "name": "تصف هذه البيانات المؤشر في الفترة المذكورة؛ ولا تثبت وحدها أسباب تغيره.", "description": "• قطر 110,136 دولار دولي · السعودية 63,051 دولار دولي · البحرين 60,670 دولار دولي · الكويت 48,254 دولار دولي (2025)\n• العالم: من 18,812 دولار دولي في 2020 إلى 21,914 دولار دولي في 2025\n• الكويت: من 49,373 دولار دولي في 2020 إلى 48,254 دولار دولي في 2025\n• الرقم من مصدر أولي موثق، والرابط في آخر السل", "uploadDate": "2026-12-23", "thumbnailUrl": "https://factpulselive.github.io/factpulselive/watch/m/b805da7c3e/poster.jpg", "contentUrl": "https://factpulselive.github.io/factpulselive/watch/m/b805da7c3e/v.mp4"}]}</script>
 </head>
 <body>
-<header>
- <div class="top"><a class="brand" href="https://factpulselive.github.io/factpulselive/data/ar/"><span class="dot" aria-hidden="true"></span>Pulse</a>
-  <nav aria-label="روابط الموقع"><a href="https://factpulselive.github.io/factpulselive/data/ar/">البيانات</a><a href="https://factpulselive.github.io/factpulselive/data/en/">English</a><a href="https://factpulselive.github.io/factpulselive/order/">اطلب تقريرًا</a></nav></div>
- <div class="hero">
-  <div>
-   <h1>بيانات العالم بالفيديو، بلا حساب</h1>
-   <p>كل ما ينشره Pulse على وسائل التواصل، هنا في المتصفح: ريلز سباق الدول، مقارنات من البنك الدولي، وألغاز ذهنية. لا تسجيل، لا ملفات تعريف ارتباط، لا تتبّع.</p>
-   <p class="en" lang="en">Everything Pulse posts on social media, right here in your browser. No sign-up, no cookies, no tracking.</p>
-   <div class="facts"><span>12 ريل</span><span>6 منشور</span><span>آخر تحديث 2026-12-27</span></div>
-  </div>
-  <div class="feat"><div class="phone"><video loop playsinline muted controls preload="metadata" poster="m/a5dbacb704/poster.jpg" aria-label="أحدث ريل"><source src="m/a5dbacb704/v.mp4" type="video/mp4"></video></div></div>
+<div id="amb" aria-hidden="true"></div><div id="grain" aria-hidden="true"></div>
+<header class="top"><a class="brand" href="https://factpulselive.github.io/factpulselive/watch/"><i aria-hidden="true"></i>Pulse</a>
+ <nav aria-label="روابط"><a href="#feed">الأحدث</a><a href="https://factpulselive.github.io/factpulselive/data/ar/">البيانات</a><a href="https://factpulselive.github.io/factpulselive/order/">اطلب تقريرًا</a><a class="cta" href="#join">اشترك مجانًا</a></nav></header>
+<section class="hero" data-a1="#1c0a0f" data-a2="#ff5a6e" data-tone="dark">
+ <div>
+  <span class="kick reveal"><b aria-hidden="true"></b>يُحدَّث يوميًا · آخر تحديث 2026-12-27</span>
+  <h1 class="reveal">بيانات العالم<span>كما لم ترها من قبل</span></h1>
+  <p class="lede reveal">أفلام قصيرة وسباقات دول وألغاز ذهنية، كل رقم فيها من مصدر رسمي. شاهدها هنا بلا حساب، وشارك بإجابتك، واشترك ليصلك الجديد كل جمعة.</p>
+  <p class="lede en reveal" lang="en">Short films, country races and brain puzzles, every number from an official source. Watch without an account, play, and get the best each Friday.</p>
+  <div class="acts reveal"><a class="btn p" href="#feed">ابدأ المشاهدة</a><a class="btn" href="#join">اشترك مجانًا</a></div>
+  <div class="stats reveal"><div><b>12</b><span>ريل</span></div><div><b>6</b><span>منشور</span></div></div>
  </div>
-</header>
-<div class="bar"><div class="chips" role="group" aria-label="تصفية">
- <button type="button" data-f="all" aria-pressed="true">الكل</button><button type="button" data-f="reel" aria-pressed="false">ريلز</button>
- <button type="button" data-f="post" aria-pressed="false">منشورات</button><button type="button" data-f="puzzle" aria-pressed="false">ألغاز</button>
-</div></div>
-<main><h2>الأحدث أولًا · Latest first</h2><div class="grid"><article data-t="reel"><div class="media v"><video controls playsinline preload="none" poster="m/a5dbacb704/poster.jpg" aria-label="هل تضيق فجوة العمر المتوقع بين الإمارات والعالم؟"><source src="m/a5dbacb704/v.mp4" type="video/mp4"></video><span class="tag r">ريل</span></div><div class="body"><time datetime="2026-12-27">2026-12-27</time><p class="cap">هل تضيق فجوة العمر المتوقع بين الإمارات والعالم؟
+ <div class="stage reveal"><div class="phone"><video loop playsinline muted autoplay preload="metadata" poster="m/a5dbacb704/poster.jpg" aria-label="أحدث ريل"><source src="m/a5dbacb704/v.mp4" type="video/mp4"></video></div></div>
+</section>
 
-متوسط العمر المتوقع عند الولادة في الإمارات: 81.7 سنة في 2009 مقابل 83.1 سنة في 2024.
+<div id="feed"><section class="scene" id="i-a5dbacb704" data-item="a5dbacb704" data-a1="#1c0a0f" data-a2="#ff5a6e" data-tone="dark"><div class="shot"><div class="frame"><video controls playsinline loop preload="none" poster="m/a5dbacb704/poster.jpg" aria-label="هل تضيق فجوة العمر المتوقع بين الإمارات والعالم؟"><source src="m/a5dbacb704/v.mp4" type="video/mp4"></video></div></div><div><div class="meta"><span class="chip ">ريل</span><time datetime="2026-12-27">2026-12-27</time></div><h2>هل تضيق فجوة العمر المتوقع بين الإمارات والعالم؟</h2><p class="cap">متوسط العمر المتوقع عند الولادة في الإمارات: 81.7 سنة في 2009 مقابل 83.1 سنة في 2024.
 المتوسط العالمي: 70.4 سنة ثم 73.5 سنة.
-
 ارتفع متوسط العمر المتوقع عند الولادة في الإمارات وبقي أعلى من المتوسط العالمي، لكن المتوسط العالمي زاد بمقدار أكبر خلال الفترة نفسها، فتقلّصت الفجوة بينهما ولم تختفِ.
-
 المغزى: البقاء فوق المتوسط العالمي لا يعني ثبات المسافة عنه؛ راقب الفجوة كما تراقب المستوى.
-
-المصدر: البنك الدولي، مؤشر SP.DYN.LE00.IN (تحديث 2026-12-16).
-
-📊 تقرير مصوّر كامل عن «الكويت والعالم: الصحة ومتوسط العمر» بصيغة PDF، وصفحتان منه مجانًا: <a href="https://factpulselive.github.io/factpulselive/ready" rel="noopener">factpulselive.github.io/factpulselive/ready</a></p><details><summary>النص كاملًا</summary><p class="full">هل تضيق فجوة العمر المتوقع بين الإمارات والعالم؟
-
-متوسط العمر المتوقع عند الولادة في الإمارات: 81.7 سنة في 2009 مقابل 83.1 سنة في 2024.
-المتوسط العالمي: 70.4 سنة ثم 73.5 سنة.
-
-ارتفع متوسط العمر المتوقع عند الولادة في الإمارات وبقي أعلى من المتوسط العالمي، لكن المتوسط العالمي زاد بمقدار أكبر خلال الفترة نفسها، فتقلّصت الفجوة بينهما ولم تختفِ.
-
-المغزى: البقاء فوق المتوسط العالمي لا يعني ثبات المسافة عنه؛ راقب الفجوة كما تراقب المستوى.
-
-المصدر: البنك الدولي، مؤشر SP.DYN.LE00.IN (تحديث 2026-12-16).
-
-📊 تقرير مصوّر كامل عن «الكويت والعالم: الصحة ومتوسط العمر» بصيغة PDF، وصفحتان منه مجانًا: <a href="https://factpulselive.github.io/factpulselive/ready" rel="noopener">factpulselive.github.io/factpulselive/ready</a></p></details></div></article><article data-t="reel"><div class="media v"><video controls playsinline preload="none" poster="m/3e9878d502/poster.jpg" aria-label="كيف ترتبط اقتصادات المنطقة بالأسواق العالمية؟"><source src="m/3e9878d502/v.mp4" type="video/mp4"></video><span class="tag r">ريل</span></div><div class="body"><time datetime="2026-12-27">2026-12-27</time><p class="cap">كيف ترتبط اقتصادات المنطقة بالأسواق العالمية؟
-
-التجارة من الناتج المحلي في 2024:
+المصدر: البنك الدولي، مؤشر SP.DYN.LE00.IN (تحديث 2026-12-16).</p><details><summary>النص كاملًا</summary><p>📊 تقرير مصوّر كامل عن «الكويت والعالم: الصحة ومتوسط العمر» بصيغة PDF، وصفحتان منه مجانًا: <a href="https://factpulselive.github.io/factpulselive/ready" rel="noopener">factpulselive.github.io/factpulselive/ready</a></p></details><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-a5dbacb704">مشاركة<span></span></button></div></div></section><section class="scene" id="i-3e9878d502" data-item="3e9878d502" data-a1="#f4ecd9" data-a2="#b7800f" data-tone="light"><div class="shot"><div class="frame"><video controls playsinline loop preload="none" poster="m/3e9878d502/poster.jpg" aria-label="كيف ترتبط اقتصادات المنطقة بالأسواق العالمية؟"><source src="m/3e9878d502/v.mp4" type="video/mp4"></video></div></div><div><div class="meta"><span class="chip ">ريل</span><time datetime="2026-12-27">2026-12-27</time></div><h2>كيف ترتبط اقتصادات المنطقة بالأسواق العالمية؟</h2><p class="cap">التجارة من الناتج المحلي في 2024:
 الإمارات: 200.5%
 البحرين: 157.5%
 عُمان: 114.7%
-الكويت: 94.0%
-السعودية: 56.4%
+الكويت: 94.0%</p><details><summary>النص كاملًا</summary><p>السعودية: 56.4%
 المتوسط العالمي: 57.4%
-
 تتخطى غالبية دول المنطقة المعدل العالمي في نسبة تجارة السلع والخدمات إلى الناتج المحلي، فيما تحاذي السعودية ذلك المستوى العام.
-
 المغزى: قد تشير هذه الفوارق إلى تباين في مستويات الانفتاح التجاري أو حجم الاعتماد على الأسواق الخارجية.
-
 💬 هل تعتمد مهنتك على السلع المستوردة؟
-
-المصدر: البنك الدولي، مؤشر NE.TRD.GNFS.ZS (تحديث 2026-12-16).</p><details><summary>النص كاملًا</summary><p class="full">كيف ترتبط اقتصادات المنطقة بالأسواق العالمية؟
-
-التجارة من الناتج المحلي في 2024:
-الإمارات: 200.5%
-البحرين: 157.5%
-عُمان: 114.7%
-الكويت: 94.0%
-السعودية: 56.4%
-المتوسط العالمي: 57.4%
-
-تتخطى غالبية دول المنطقة المعدل العالمي في نسبة تجارة السلع والخدمات إلى الناتج المحلي، فيما تحاذي السعودية ذلك المستوى العام.
-
-المغزى: قد تشير هذه الفوارق إلى تباين في مستويات الانفتاح التجاري أو حجم الاعتماد على الأسواق الخارجية.
-
-💬 هل تعتمد مهنتك على السلع المستوردة؟
-
-المصدر: البنك الدولي، مؤشر NE.TRD.GNFS.ZS (تحديث 2026-12-16).</p></details><details><summary>English</summary><p class="full en" lang="en">How do regional economies connect with global markets?
+المصدر: البنك الدولي، مؤشر NE.TRD.GNFS.ZS (تحديث 2026-12-16).</p></details><details><summary>English</summary><p class="en" lang="en">How do regional economies connect with global markets?
 Trade (% of GDP), 2024:
 UAE: 200.5%
 Bahrain: 157.5%
@@ -155,83 +147,31 @@ Takeaway: These disparities might suggest differing levels of market openness or
 
 Source: World Bank, World Development Indicators (NE.TRD.GNFS.ZS, updated 2026-12-16).
 
-📊 تقرير مصوّر كامل عن «اقتصادات الخليج: الدخل والتضخم» بصيغة PDF، وصفحتان منه مجانًا: <a href="https://factpulselive.github.io/factpulselive/ready" rel="noopener">factpulselive.github.io/factpulselive/ready</a></p></details></div></article><article data-t="reel"><div class="media v"><video controls playsinline preload="none" poster="m/3c6aa44bf9/poster.jpg" aria-label="أين ارتفعت الأسعار في البحرين وأين تراجعت؟"><source src="m/3c6aa44bf9/v.mp4" type="video/mp4"></video><span class="tag r">ريل</span></div><div class="body"><time datetime="2026-12-26">2026-12-26</time><p class="cap">أين ارتفعت الأسعار في البحرين وأين تراجعت؟
-
-التضخم السنوي في البحرين (أكتوبر 2026 مقارنة بالشهر نفسه من العام السابق): 4.0%
+📊 تقرير مصوّر كامل عن «اقتصادات الخليج: الدخل والتضخم» بصيغة PDF، وصفحتان منه مجانًا: <a href="https://factpulselive.github.io/factpulselive/ready" rel="noopener">factpulselive.github.io/factpulselive/ready</a></p></details><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-3e9878d502">مشاركة<span></span></button></div></div></section><section class="scene" id="i-3c6aa44bf9" data-item="3c6aa44bf9" data-a1="#f4ecd9" data-a2="#b7800f" data-tone="light"><div class="shot"><div class="frame"><video controls playsinline loop preload="none" poster="m/3c6aa44bf9/poster.jpg" aria-label="أين ارتفعت الأسعار في البحرين وأين تراجعت؟"><source src="m/3c6aa44bf9/v.mp4" type="video/mp4"></video></div></div><div><div class="meta"><span class="chip ">ريل</span><time datetime="2026-12-26">2026-12-26</time></div><h2>أين ارتفعت الأسعار في البحرين وأين تراجعت؟</h2><p class="cap">التضخم السنوي في البحرين (أكتوبر 2026 مقارنة بالشهر نفسه من العام السابق): 4.0%
 النقل: +14.4%
 الغذاء والمشروبات: +9.4%
 الترفيه والثقافة: +4.2%
-المطاعم والفنادق: +1.4%
-سلع وخدمات أخرى: +0.2%
+المطاعم والفنادق: +1.4%</p><details><summary>النص كاملًا</summary><p>سلع وخدمات أخرى: +0.2%
 الاتصالات: +0.2%
 التعليم: 0.0%
 الصحة: −0.3%
 الأثاث والصيانة: −0.3%
 السكن والمرافق: −0.9%
 الملابس والأحذية: −9.2%
-
 النقل هو الأعلى ارتفاعًا، يليه الغذاء والمشروبات، وكلاهما فوق المعدل العام. في المقابل تراجعت أسعار الملابس والأحذية بوضوح، وانخفض السكن والمرافق انخفاضًا طفيفًا، واستقر التعليم.
-
 المغزى: المعدل العام يخفي مسارات متباعدة: أسعار تصعد بقوة وأخرى تتراجع في الوقت نفسه.
-
 المصدر: هيئة المعلومات والحكومة الإلكترونية – البحرين، الرقم القياسي لأسعار المستهلك (تحديث 2026-11-30).
-
-📊 تقرير مصوّر كامل عن «اقتصادات الخليج: الدخل والتضخم» بصيغة PDF، وصفحتان منه مجانًا: <a href="https://factpulselive.github.io/factpulselive/ready" rel="noopener">factpulselive.github.io/factpulselive/ready</a></p><details><summary>النص كاملًا</summary><p class="full">أين ارتفعت الأسعار في البحرين وأين تراجعت؟
-
-التضخم السنوي في البحرين (أكتوبر 2026 مقارنة بالشهر نفسه من العام السابق): 4.0%
-النقل: +14.4%
-الغذاء والمشروبات: +9.4%
-الترفيه والثقافة: +4.2%
-المطاعم والفنادق: +1.4%
-سلع وخدمات أخرى: +0.2%
-الاتصالات: +0.2%
-التعليم: 0.0%
-الصحة: −0.3%
-الأثاث والصيانة: −0.3%
-السكن والمرافق: −0.9%
-الملابس والأحذية: −9.2%
-
-النقل هو الأعلى ارتفاعًا، يليه الغذاء والمشروبات، وكلاهما فوق المعدل العام. في المقابل تراجعت أسعار الملابس والأحذية بوضوح، وانخفض السكن والمرافق انخفاضًا طفيفًا، واستقر التعليم.
-
-المغزى: المعدل العام يخفي مسارات متباعدة: أسعار تصعد بقوة وأخرى تتراجع في الوقت نفسه.
-
-المصدر: هيئة المعلومات والحكومة الإلكترونية – البحرين، الرقم القياسي لأسعار المستهلك (تحديث 2026-11-30).
-
-📊 تقرير مصوّر كامل عن «اقتصادات الخليج: الدخل والتضخم» بصيغة PDF، وصفحتان منه مجانًا: <a href="https://factpulselive.github.io/factpulselive/ready" rel="noopener">factpulselive.github.io/factpulselive/ready</a></p></details></div></article><article data-t="reel"><div class="media v"><video controls playsinline preload="none" poster="m/b165271a57/poster.jpg" aria-label="كيف تتفاوت فرص دخول الشباب لسوق العمل الخليجي؟"><source src="m/b165271a57/v.mp4" type="video/mp4"></video><span class="tag r">ريل</span></div><div class="body"><time datetime="2026-12-26">2026-12-26</time><p class="cap">كيف تتفاوت فرص دخول الشباب لسوق العمل الخليجي؟
-
-بطالة الشباب (15–24 سنة) في 2025:
+📊 تقرير مصوّر كامل عن «اقتصادات الخليج: الدخل والتضخم» بصيغة PDF، وصفحتان منه مجانًا: <a href="https://factpulselive.github.io/factpulselive/ready" rel="noopener">factpulselive.github.io/factpulselive/ready</a></p></details><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-3c6aa44bf9">مشاركة<span></span></button></div></div></section><section class="scene" id="i-b165271a57" data-item="b165271a57" data-a1="#f4ecd9" data-a2="#b7800f" data-tone="light"><div class="shot"><div class="frame"><video controls playsinline loop preload="none" poster="m/b165271a57/poster.jpg" aria-label="كيف تتفاوت فرص دخول الشباب لسوق العمل الخليجي؟"><source src="m/b165271a57/v.mp4" type="video/mp4"></video></div></div><div><div class="meta"><span class="chip ">ريل</span><time datetime="2026-12-26">2026-12-26</time></div><h2>كيف تتفاوت فرص دخول الشباب لسوق العمل الخليجي؟</h2><p class="cap">بطالة الشباب (15–24 سنة) في 2025:
 الكويت: 15.1%
 عُمان: 13.9%
 السعودية: 10.0%
-الإمارات: 6.5%
-البحرين: 5.4%
+الإمارات: 6.5%</p><details><summary>النص كاملًا</summary><p>البحرين: 5.4%
 قطر: 0.6%
 المتوسط العالمي: 13.4%
-
 تتجاوز بعض الدول المعدلات العالمية في نسب الباحثين عن عمل، بينما تنخفض هذه النسب بشكل كبير في أسواق أخرى، مما يظهر تفاوتاً في استيعاب الكفاءات الشابة.
-
 المغزى: التفاوت يعود ربما لاختلاف هيكلة الوظائف والبرامج الوطنية لدمج الخريجين في كل سوق.
-
 💬 أي سوق خليجي تراه الأكثر استقطاباً للكفاءات؟
-
-المصدر: البنك الدولي، مؤشر SL.UEM.1524.ZS (تحديث 2026-12-16).</p><details><summary>النص كاملًا</summary><p class="full">كيف تتفاوت فرص دخول الشباب لسوق العمل الخليجي؟
-
-بطالة الشباب (15–24 سنة) في 2025:
-الكويت: 15.1%
-عُمان: 13.9%
-السعودية: 10.0%
-الإمارات: 6.5%
-البحرين: 5.4%
-قطر: 0.6%
-المتوسط العالمي: 13.4%
-
-تتجاوز بعض الدول المعدلات العالمية في نسب الباحثين عن عمل، بينما تنخفض هذه النسب بشكل كبير في أسواق أخرى، مما يظهر تفاوتاً في استيعاب الكفاءات الشابة.
-
-المغزى: التفاوت يعود ربما لاختلاف هيكلة الوظائف والبرامج الوطنية لدمج الخريجين في كل سوق.
-
-💬 أي سوق خليجي تراه الأكثر استقطاباً للكفاءات؟
-
-المصدر: البنك الدولي، مؤشر SL.UEM.1524.ZS (تحديث 2026-12-16).</p></details><details><summary>English</summary><p class="full en" lang="en">How does youth labor entry vary across the Gulf?
+المصدر: البنك الدولي، مؤشر SL.UEM.1524.ZS (تحديث 2026-12-16).</p></details><details><summary>English</summary><p class="en" lang="en">How does youth labor entry vary across the Gulf?
 Youth unemployment (ages 15-24), 2025:
 Kuwait: 15.1%
 Oman: 13.9%
@@ -247,282 +187,132 @@ Takeaway: Variation might stem from differing job structures and national progra
 
 Source: World Bank, World Development Indicators (SL.UEM.1524.ZS, updated 2026-12-16).
 
-📊 تقرير مصوّر كامل عن «اقتصادات الخليج: الدخل والتضخم» بصيغة PDF، وصفحتان منه مجانًا: <a href="https://factpulselive.github.io/factpulselive/ready" rel="noopener">factpulselive.github.io/factpulselive/ready</a></p></details></div></article><article data-t="post"><div class="media"><div class="car"><img src="m/5bcd9e1ecb/s1.jpg" alt="موظف لا ينام — 1" loading="lazy" decoding="async"><img src="m/5bcd9e1ecb/s2.jpg" alt="موظف لا ينام — 2" loading="lazy" decoding="async"><img src="m/5bcd9e1ecb/s3.jpg" alt="موظف لا ينام — 3" loading="lazy" decoding="async"></div><span class="count">1 / 3</span><span class="tag r">منشور</span></div><div class="body"><time datetime="2026-12-25">2026-12-25</time><p class="cap">موظف لا ينام
-
-نظام وكلاء يقرأ بريدك كل ساعتين، يصنّف العاجل، ويجهز الردود للمراجعة. أنت تقرر، هو يرتّب.
-
-نبني لك هذا لعملك. راسلنا على الخاص بكلمة: أتمتة</p></div></article><article data-t="reel"><div class="media v"><video controls playsinline preload="none" poster="m/f2a352a338/poster.jpg" aria-label="سباق الدول | نصيب الفرد من الناتج المحلي — العالم من 2000 إلى 2025"><source src="m/f2a352a338/v.mp4" type="video/mp4"></video><span class="tag r">ريل</span></div><div class="body"><time datetime="2026-12-25">2026-12-25</time><p class="cap">سباق الدول | نصيب الفرد من الناتج المحلي — العالم من 2000 إلى 2025
-شاهد من يتقدّم ومن يتراجع 👀
-
+📊 تقرير مصوّر كامل عن «اقتصادات الخليج: الدخل والتضخم» بصيغة PDF، وصفحتان منه مجانًا: <a href="https://factpulselive.github.io/factpulselive/ready" rel="noopener">factpulselive.github.io/factpulselive/ready</a></p></details><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-b165271a57">مشاركة<span></span></button></div></div></section><section class="scene" id="i-5bcd9e1ecb" data-item="5bcd9e1ecb" data-a1="#071321" data-a2="#36d6ff" data-tone="dark"><div class="shot wide"><div class="frame"><div class="car" tabindex="0" aria-label="موظف لا ينام"><img src="m/5bcd9e1ecb/s1.jpg" alt="موظف لا ينام — 1" loading="lazy" decoding="async"><img src="m/5bcd9e1ecb/s2.jpg" alt="موظف لا ينام — 2" loading="lazy" decoding="async"><img src="m/5bcd9e1ecb/s3.jpg" alt="موظف لا ينام — 3" loading="lazy" decoding="async"></div></div><div class="nav2"><button type="button" data-d="p" aria-label="السابق">→</button><span>1 / 3</span><button type="button" data-d="n" aria-label="التالي">←</button></div></div><div><div class="meta"><span class="chip ">منشور</span><time datetime="2026-12-25">2026-12-25</time></div><h2>موظف لا ينام</h2><p class="cap">نظام وكلاء يقرأ بريدك كل ساعتين، يصنّف العاجل، ويجهز الردود للمراجعة. أنت تقرر، هو يرتّب.
+نبني لك هذا لعملك. راسلنا على الخاص بكلمة: أتمتة</p><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-5bcd9e1ecb">مشاركة<span></span></button></div></div></section><section class="scene" id="i-f2a352a338" data-item="f2a352a338" data-a1="#f4ecd9" data-a2="#b7800f" data-tone="light"><div class="shot"><div class="frame"><video controls playsinline loop preload="none" poster="m/f2a352a338/poster.jpg" aria-label="سباق الدول | نصيب الفرد من الناتج المحلي — العالم من 2000 إلى 2025"><source src="m/f2a352a338/v.mp4" type="video/mp4"></video></div></div><div><div class="meta"><span class="chip ">ريل</span><time datetime="2026-12-25">2026-12-25</time></div><h2>سباق الدول | نصيب الفرد من الناتج المحلي — العالم من 2000 إلى 2025</h2><p class="cap">شاهد من يتقدّم ومن يتراجع 👀
 🏁 2000: الصدارة — اليابان (39,753$)
 🏆 2025: الصدارة — أيرلندا (124,328$)
-
 1. أيرلندا: 124,328$
-2. سويسرا: 114,829$
-3. سنغافورة: 98,814$
+2. سويسرا: 114,829$</p><details><summary>النص كاملًا</summary><p>3. سنغافورة: 98,814$
 4. النرويج: 94,594$
 5. الولايات المتحدة: 90,027$
 الأولى خليجيًا: قطر — المرتبة 7 من 153
 الكويت: من 19,296$ في 2000 إلى 32,312$ في 2025 — المرتبة 33
-
 الدول التي يزيد سكانها على مليون نسمة. السنوات الناقصة بين قيمتين معلنتين مقدّرة على خط مستقيم.
-المصدر: البنك الدولي، مؤشرات التنمية العالمية (NY.GDP.PCAP.CD).</p><details><summary>النص كاملًا</summary><p class="full">سباق الدول | نصيب الفرد من الناتج المحلي — العالم من 2000 إلى 2025
-شاهد من يتقدّم ومن يتراجع 👀
-
-🏁 2000: الصدارة — اليابان (39,753$)
-🏆 2025: الصدارة — أيرلندا (124,328$)
-
-1. أيرلندا: 124,328$
-2. سويسرا: 114,829$
-3. سنغافورة: 98,814$
-4. النرويج: 94,594$
-5. الولايات المتحدة: 90,027$
-الأولى خليجيًا: قطر — المرتبة 7 من 153
-الكويت: من 19,296$ في 2000 إلى 32,312$ في 2025 — المرتبة 33
-
-الدول التي يزيد سكانها على مليون نسمة. السنوات الناقصة بين قيمتين معلنتين مقدّرة على خط مستقيم.
-المصدر: البنك الدولي، مؤشرات التنمية العالمية (NY.GDP.PCAP.CD).</p></details><details><summary>English</summary><p class="full en" lang="en">Country race: GDP per capita, 2000–2025. Leader in 2025: Ireland.
-Source: World Bank, World Development Indicators.</p></details></div></article><article data-t="reel"><div class="media v"><video controls playsinline preload="none" poster="m/8250564abb/poster.jpg" aria-label="ترتيب الدول العربية | نصيب الفرد من الناتج المحلي — 2025"><source src="m/8250564abb/v.mp4" type="video/mp4"></video><span class="tag r">ريل</span></div><div class="body"><time datetime="2026-12-25">2026-12-25</time><p class="cap">ترتيب الدول العربية | نصيب الفرد من الناتج المحلي — 2025
-من الأعلى إلى الأدنى، والأولى في آخر الفيديو 👀
-
+المصدر: البنك الدولي، مؤشرات التنمية العالمية (NY.GDP.PCAP.CD).</p></details><details><summary>English</summary><p class="en" lang="en">Country race: GDP per capita, 2000–2025. Leader in 2025: Ireland.
+Source: World Bank, World Development Indicators.</p></details><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-f2a352a338">مشاركة<span></span></button></div></div></section><section class="scene" id="i-8250564abb" data-item="8250564abb" data-a1="#f4ecd9" data-a2="#b7800f" data-tone="light"><div class="shot"><div class="frame"><video controls playsinline loop preload="none" poster="m/8250564abb/poster.jpg" aria-label="ترتيب الدول العربية | نصيب الفرد من الناتج المحلي — 2025"><source src="m/8250564abb/v.mp4" type="video/mp4"></video></div></div><div><div class="meta"><span class="chip ">ريل</span><time datetime="2026-12-25">2026-12-25</time></div><h2>ترتيب الدول العربية | نصيب الفرد من الناتج المحلي — 2025</h2><p class="cap">من الأعلى إلى الأدنى، والأولى في آخر الفيديو 👀
 1. قطر: 75,019$
 2. الإمارات: 53,365$
 3. السعودية: 34,445$
-4. الكويت: 32,312$
-5. البحرين: 30,541$
+4. الكويت: 32,312$</p><details><summary>النص كاملًا</summary><p>5. البحرين: 30,541$
 6. عُمان: 19,970$
 7. لبنان: 6,305$
-
 الأعلى خليجيًا في القائمة: قطر
-
 قيم سنة 2025 لكل الدول، كما نشرها البنك الدولي. الدول التي يزيد سكانها على مليون نسمة.
-المصدر: البنك الدولي، مؤشرات التنمية العالمية (NY.GDP.PCAP.CD).</p><details><summary>النص كاملًا</summary><p class="full">ترتيب الدول العربية | نصيب الفرد من الناتج المحلي — 2025
-من الأعلى إلى الأدنى، والأولى في آخر الفيديو 👀
-
-1. قطر: 75,019$
-2. الإمارات: 53,365$
-3. السعودية: 34,445$
-4. الكويت: 32,312$
-5. البحرين: 30,541$
-6. عُمان: 19,970$
-7. لبنان: 6,305$
-
-الأعلى خليجيًا في القائمة: قطر
-
-قيم سنة 2025 لكل الدول، كما نشرها البنك الدولي. الدول التي يزيد سكانها على مليون نسمة.
-المصدر: البنك الدولي، مؤشرات التنمية العالمية (NY.GDP.PCAP.CD).</p></details><details><summary>English</summary><p class="full en" lang="en">Ranking Arab countries by gdp per capita, 2025. First: Qatar.
-Source: World Bank, World Development Indicators.</p></details></div></article><article data-t="reel"><div class="media v"><video controls playsinline preload="none" poster="m/776e31b969/poster.jpg" aria-label="هل سيأخذ الذكاء وظيفتك؟ — الحلقة ١"><source src="m/776e31b969/v.mp4" type="video/mp4"></video><span class="tag r">ريل</span></div><div class="body"><time datetime="2026-12-25">2026-12-25</time><p class="cap">هل سيأخذ الذكاء وظيفتك؟ — الحلقة ١
-
-• 142,393: تسريحًا أرجعته الشركات الأمريكية إلى الذكاء الاصطناعي في 2026 (بزيادة 160% عن 2025)
+المصدر: البنك الدولي، مؤشرات التنمية العالمية (NY.GDP.PCAP.CD).</p></details><details><summary>English</summary><p class="en" lang="en">Ranking Arab countries by gdp per capita, 2025. First: Qatar.
+Source: World Bank, World Development Indicators.</p></details><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-8250564abb">مشاركة<span></span></button></div></div></section><section class="scene" id="i-776e31b969" data-item="776e31b969" data-a1="#071321" data-a2="#36d6ff" data-tone="dark"><div class="shot"><div class="frame"><video controls playsinline loop preload="none" poster="m/776e31b969/poster.jpg" aria-label="هل سيأخذ الذكاء وظيفتك؟ — الحلقة ١"><source src="m/776e31b969/v.mp4" type="video/mp4"></video></div></div><div><div class="meta"><span class="chip ">ريل</span><time datetime="2026-12-25">2026-12-25</time></div><h2>هل سيأخذ الذكاء وظيفتك؟ — الحلقة ١</h2><p class="cap">• 142,393: تسريحًا أرجعته الشركات الأمريكية إلى الذكاء الاصطناعي في 2026 (بزيادة 160% عن 2025)
 • −41%: إجمالي التسريحات المعلنة في أمريكا (يناير–نوفمبر 2026) (مقارنة بالفترة نفسها من 2025)
 • 21%: حصة الذكاء الاصطناعي من كل التسريحات المعلنة هذا العام (السبب الأشهر… لا الأكبر)
 • 52M وظيفة قد تختفي / 217M وظيفة قد تُخلق (توقعات المنتدى الاقتصادي العالمي حتى 2032)
-
-الخلاصة: الخطر ليس الذكاء… بل من يُحسن استخدامه.
-الحلقة القادمة: هل نحن في فقاعة؟
-
+الخلاصة: الخطر ليس الذكاء… بل من يُحسن استخدامه.</p><details><summary>النص كاملًا</summary><p>الحلقة القادمة: هل نحن في فقاعة؟
 المصادر:
 - Challenger, Gray &amp; Christmas — بيانات التسريح حتى نوفمبر 2026 (عبر Unusual Whales، 24 ديسمبر 2026)
-- المنتدى الاقتصادي العالمي — توقعات الوظائف حتى 2032 (عبر ENM News، 19 ديسمبر 2026)</p><details><summary>النص كاملًا</summary><p class="full">هل سيأخذ الذكاء وظيفتك؟ — الحلقة ١
-
-• 142,393: تسريحًا أرجعته الشركات الأمريكية إلى الذكاء الاصطناعي في 2026 (بزيادة 160% عن 2025)
-• −41%: إجمالي التسريحات المعلنة في أمريكا (يناير–نوفمبر 2026) (مقارنة بالفترة نفسها من 2025)
-• 21%: حصة الذكاء الاصطناعي من كل التسريحات المعلنة هذا العام (السبب الأشهر… لا الأكبر)
-• 52M وظيفة قد تختفي / 217M وظيفة قد تُخلق (توقعات المنتدى الاقتصادي العالمي حتى 2032)
-
-الخلاصة: الخطر ليس الذكاء… بل من يُحسن استخدامه.
-الحلقة القادمة: هل نحن في فقاعة؟
-
-المصادر:
-- Challenger, Gray &amp; Christmas — بيانات التسريح حتى نوفمبر 2026 (عبر Unusual Whales، 24 ديسمبر 2026)
-- المنتدى الاقتصادي العالمي — توقعات الوظائف حتى 2032 (عبر ENM News، 19 ديسمبر 2026)</p></details></div></article><article data-t="post"><div class="media"><div class="car"><img src="m/6ee8b6d4f3/s1.jpg" alt="كيف تغيّر الالتحاق بالتعليم العالي في السعودية مقارنةً بالعالم؟ — 1" loading="lazy" decoding="async"><img src="m/6ee8b6d4f3/s2.jpg" alt="كيف تغيّر الالتحاق بالتعليم العالي في السعودية مقارنةً بالعالم؟ — 2" loading="lazy" decoding="async"></div><span class="count">1 / 2</span><span class="tag r">منشور</span></div><div class="body"><time datetime="2026-12-24">2026-12-24</time><p class="cap">كيف تغيّر الالتحاق بالتعليم العالي في السعودية مقارنةً بالعالم؟
-
-الالتحاق بالتعليم العالي (إجمالي) في السعودية: 29.3% في 2010 مقابل 84.6% في 2025.
+- المنتدى الاقتصادي العالمي — توقعات الوظائف حتى 2032 (عبر ENM News، 19 ديسمبر 2026)</p></details><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-776e31b969">مشاركة<span></span></button></div></div></section><section class="scene" id="i-6ee8b6d4f3" data-item="6ee8b6d4f3" data-a1="#eef1f8" data-a2="#3550e8" data-tone="light"><div class="shot wide"><div class="frame"><div class="car" tabindex="0" aria-label="كيف تغيّر الالتحاق بالتعليم العالي في السعودية مقارنةً بالعالم؟"><img src="m/6ee8b6d4f3/s1.jpg" alt="كيف تغيّر الالتحاق بالتعليم العالي في السعودية مقارنةً بالعالم؟ — 1" loading="lazy" decoding="async"><img src="m/6ee8b6d4f3/s2.jpg" alt="كيف تغيّر الالتحاق بالتعليم العالي في السعودية مقارنةً بالعالم؟ — 2" loading="lazy" decoding="async"></div></div><div class="nav2"><button type="button" data-d="p" aria-label="السابق">→</button><span>1 / 2</span><button type="button" data-d="n" aria-label="التالي">←</button></div></div><div><div class="meta"><span class="chip ">منشور</span><time datetime="2026-12-24">2026-12-24</time></div><h2>كيف تغيّر الالتحاق بالتعليم العالي في السعودية مقارنةً بالعالم؟</h2><p class="cap">الالتحاق بالتعليم العالي (إجمالي) في السعودية: 29.3% في 2010 مقابل 84.6% في 2025.
 المتوسط العالمي: 30.4% ثم 43.8%.
-
 كان معدل الالتحاق الإجمالي في السعودية أدنى قليلًا من المتوسط العالمي، ثم أصبح أعلى منه بفارق واسع. وارتفع المتوسط العالمي أيضًا، لكن بوتيرة أبطأ.
-
 المغزى: المقارنة بالمتوسط العالمي توضّح ما لا يظهره الرقم المحلي وحده: الاتجاه مشترك، والوتيرة مختلفة.
-
-المصدر: البنك الدولي، مؤشر SE.TER.ENRR (تحديث 2026-12-16).</p><details><summary>النص كاملًا</summary><p class="full">كيف تغيّر الالتحاق بالتعليم العالي في السعودية مقارنةً بالعالم؟
-
-الالتحاق بالتعليم العالي (إجمالي) في السعودية: 29.3% في 2010 مقابل 84.6% في 2025.
-المتوسط العالمي: 30.4% ثم 43.8%.
-
-كان معدل الالتحاق الإجمالي في السعودية أدنى قليلًا من المتوسط العالمي، ثم أصبح أعلى منه بفارق واسع. وارتفع المتوسط العالمي أيضًا، لكن بوتيرة أبطأ.
-
-المغزى: المقارنة بالمتوسط العالمي توضّح ما لا يظهره الرقم المحلي وحده: الاتجاه مشترك، والوتيرة مختلفة.
-
-المصدر: البنك الدولي، مؤشر SE.TER.ENRR (تحديث 2026-12-16).</p></details></div></article><article data-t="post"><div class="media"><div class="car"><img src="m/cb5e3aa4f1/s1.jpg" alt="كيف تغيّرت انبعاثات الفرد في الإمارات مقارنةً بالعالم؟ — 1" loading="lazy" decoding="async"><img src="m/cb5e3aa4f1/s2.jpg" alt="كيف تغيّرت انبعاثات الفرد في الإمارات مقارنةً بالعالم؟ — 2" loading="lazy" decoding="async"></div><span class="count">1 / 2</span><span class="tag r">منشور</span></div><div class="body"><time datetime="2026-12-24">2026-12-24</time><p class="cap">كيف تغيّرت انبعاثات الفرد في الإمارات مقارنةً بالعالم؟
-
-انبعاثات ثاني أكسيد الكربون للفرد (طن) في الإمارات: 24.7 طن في 2009 مقابل 18.3 طن في 2024.
+المصدر: البنك الدولي، مؤشر SE.TER.ENRR (تحديث 2026-12-16).</p><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-6ee8b6d4f3">مشاركة<span></span></button></div></div></section><section class="scene" id="i-cb5e3aa4f1" data-item="cb5e3aa4f1" data-a1="#06170e" data-a2="#3fdc8c" data-tone="dark"><div class="shot wide"><div class="frame"><div class="car" tabindex="0" aria-label="كيف تغيّرت انبعاثات الفرد في الإمارات مقارنةً بالعالم؟"><img src="m/cb5e3aa4f1/s1.jpg" alt="كيف تغيّرت انبعاثات الفرد في الإمارات مقارنةً بالعالم؟ — 1" loading="lazy" decoding="async"><img src="m/cb5e3aa4f1/s2.jpg" alt="كيف تغيّرت انبعاثات الفرد في الإمارات مقارنةً بالعالم؟ — 2" loading="lazy" decoding="async"></div></div><div class="nav2"><button type="button" data-d="p" aria-label="السابق">→</button><span>1 / 2</span><button type="button" data-d="n" aria-label="التالي">←</button></div></div><div><div class="meta"><span class="chip ">منشور</span><time datetime="2026-12-24">2026-12-24</time></div><h2>كيف تغيّرت انبعاثات الفرد في الإمارات مقارنةً بالعالم؟</h2><p class="cap">انبعاثات ثاني أكسيد الكربون للفرد (طن) في الإمارات: 24.7 طن في 2009 مقابل 18.3 طن في 2024.
 المتوسط العالمي: 4.5 طن ثم 4.7 طن.
-
 تراجعت انبعاثات ثاني أكسيد الكربون للفرد في الإمارات بين عامي المقارنة، بينما ارتفع المتوسط العالمي ارتفاعًا طفيفًا. ضاقت الفجوة، لكن مستوى الإمارات ما زال أعلى بكثير من المتوسط العالمي.
-
 المغزى: اتجاه التغيّر لا يكفي وحده؛ فالصورة تكتمل حين نقرأ معه المستوى والفجوة مع العالم.
-
-المصدر: البنك الدولي، مؤشر EN.GHG.CO2.PC.CE.AR5 (تحديث 2026-12-16).</p><details><summary>النص كاملًا</summary><p class="full">كيف تغيّرت انبعاثات الفرد في الإمارات مقارنةً بالعالم؟
-
-انبعاثات ثاني أكسيد الكربون للفرد (طن) في الإمارات: 24.7 طن في 2009 مقابل 18.3 طن في 2024.
-المتوسط العالمي: 4.5 طن ثم 4.7 طن.
-
-تراجعت انبعاثات ثاني أكسيد الكربون للفرد في الإمارات بين عامي المقارنة، بينما ارتفع المتوسط العالمي ارتفاعًا طفيفًا. ضاقت الفجوة، لكن مستوى الإمارات ما زال أعلى بكثير من المتوسط العالمي.
-
-المغزى: اتجاه التغيّر لا يكفي وحده؛ فالصورة تكتمل حين نقرأ معه المستوى والفجوة مع العالم.
-
-المصدر: البنك الدولي، مؤشر EN.GHG.CO2.PC.CE.AR5 (تحديث 2026-12-16).</p></details></div></article><article data-t="post"><div class="media"><div class="car"><img src="m/53569eb9d6/s1.jpg" alt="أين تقف مشاركة المرأة الخليجية في سوق العمل عالميًا؟ — 1" loading="lazy" decoding="async"><img src="m/53569eb9d6/s2.jpg" alt="أين تقف مشاركة المرأة الخليجية في سوق العمل عالميًا؟ — 2" loading="lazy" decoding="async"></div><span class="count">1 / 2</span><span class="tag r">منشور</span></div><div class="body"><time datetime="2026-12-24">2026-12-24</time><p class="cap">أين تقف مشاركة المرأة الخليجية في سوق العمل عالميًا؟
-
-مشاركة النساء في سوق العمل في 2025:
+المصدر: البنك الدولي، مؤشر EN.GHG.CO2.PC.CE.AR5 (تحديث 2026-12-16).</p><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-cb5e3aa4f1">مشاركة<span></span></button></div></div></section><section class="scene" id="i-53569eb9d6" data-item="53569eb9d6" data-a1="#f8ebe7" data-a2="#d43d63" data-tone="light"><div class="shot wide"><div class="frame"><div class="car" tabindex="0" aria-label="أين تقف مشاركة المرأة الخليجية في سوق العمل عالميًا؟"><img src="m/53569eb9d6/s1.jpg" alt="أين تقف مشاركة المرأة الخليجية في سوق العمل عالميًا؟ — 1" loading="lazy" decoding="async"><img src="m/53569eb9d6/s2.jpg" alt="أين تقف مشاركة المرأة الخليجية في سوق العمل عالميًا؟ — 2" loading="lazy" decoding="async"></div></div><div class="nav2"><button type="button" data-d="p" aria-label="السابق">→</button><span>1 / 2</span><button type="button" data-d="n" aria-label="التالي">←</button></div></div><div><div class="meta"><span class="chip ">منشور</span><time datetime="2026-12-24">2026-12-24</time></div><h2>أين تقف مشاركة المرأة الخليجية في سوق العمل عالميًا؟</h2><p class="cap">مشاركة النساء في سوق العمل في 2025:
 قطر: 61.9%
 الإمارات: 53.0%
 الكويت: 47.2%
-البحرين: 42.3%
-السعودية: 33.6%
+البحرين: 42.3%</p><details><summary>النص كاملًا</summary><p>السعودية: 33.6%
 عُمان: 30.0%
 المتوسط العالمي: 48.9%
-
 تتصدر قطر دول الخليج تليها الإمارات، وكلتاهما فوق المتوسط العالمي. أما الكويت فتقترب منه من الأسفل، ثم تأتي البحرين فالسعودية، وتسجل عُمان أدنى مشاركة خليجيًا.
-
 المغزى: لا توجد صورة خليجية موحدة؛ فالتفاوت بين دول المنطقة واسع، والمتوسط العالمي يمر بينها.
-
-المصدر: البنك الدولي، مؤشر SL.TLF.CACT.FE.ZS (تحديث 2026-12-16).</p><details><summary>النص كاملًا</summary><p class="full">أين تقف مشاركة المرأة الخليجية في سوق العمل عالميًا؟
-
-مشاركة النساء في سوق العمل في 2025:
-قطر: 61.9%
-الإمارات: 53.0%
-الكويت: 47.2%
-البحرين: 42.3%
-السعودية: 33.6%
-عُمان: 30.0%
-المتوسط العالمي: 48.9%
-
-تتصدر قطر دول الخليج تليها الإمارات، وكلتاهما فوق المتوسط العالمي. أما الكويت فتقترب منه من الأسفل، ثم تأتي البحرين فالسعودية، وتسجل عُمان أدنى مشاركة خليجيًا.
-
-المغزى: لا توجد صورة خليجية موحدة؛ فالتفاوت بين دول المنطقة واسع، والمتوسط العالمي يمر بينها.
-
-المصدر: البنك الدولي، مؤشر SL.TLF.CACT.FE.ZS (تحديث 2026-12-16).</p></details></div></article><article data-t="reel"><div class="media v"><video controls playsinline preload="none" poster="m/5a830fb5b1/poster.jpg" aria-label="كيف اتسع فارق استخدام الإنترنت بين السعودية والمتوسط العالمي؟"><source src="m/5a830fb5b1/v.mp4" type="video/mp4"></video><span class="tag r">ريل</span></div><div class="body"><time datetime="2026-12-24">2026-12-24</time><p class="cap">كيف اتسع فارق استخدام الإنترنت بين السعودية والمتوسط العالمي؟
-
-مستخدمو الإنترنت في السعودية: 38.0% في 2009 مقابل 100.0% في 2024.
+المصدر: البنك الدولي، مؤشر SL.TLF.CACT.FE.ZS (تحديث 2026-12-16).</p></details><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-53569eb9d6">مشاركة<span></span></button></div></div></section><section class="scene" id="i-5a830fb5b1" data-item="5a830fb5b1" data-a1="#071321" data-a2="#36d6ff" data-tone="dark"><div class="shot"><div class="frame"><video controls playsinline loop preload="none" poster="m/5a830fb5b1/poster.jpg" aria-label="كيف اتسع فارق استخدام الإنترنت بين السعودية والمتوسط العالمي؟"><source src="m/5a830fb5b1/v.mp4" type="video/mp4"></video></div></div><div><div class="meta"><span class="chip ">ريل</span><time datetime="2026-12-24">2026-12-24</time></div><h2>كيف اتسع فارق استخدام الإنترنت بين السعودية والمتوسط العالمي؟</h2><p class="cap">مستخدمو الإنترنت في السعودية: 38.0% في 2009 مقابل 100.0% في 2024.
 المتوسط العالمي: 25.5% ثم 72.3%.
-
 ارتفعت نسبة مستخدمي الإنترنت في السعودية وفي العالم معًا بين بداية الفترة ونهايتها. وكانت النسبة السعودية أعلى من المتوسط العالمي في البداية، ثم أصبح الفارق بينهما أوسع في النهاية.
-
 المغزى: الاتجاه صاعد محليًا وعالميًا، لكن الارتفاع في السعودية كان أكبر، فاتسع الفارق مع المتوسط العالمي.
-
-المصدر: البنك الدولي، مؤشر IT.NET.USER.ZS (تحديث 2026-12-16).</p><details><summary>النص كاملًا</summary><p class="full">كيف اتسع فارق استخدام الإنترنت بين السعودية والمتوسط العالمي؟
-
-مستخدمو الإنترنت في السعودية: 38.0% في 2009 مقابل 100.0% في 2024.
-المتوسط العالمي: 25.5% ثم 72.3%.
-
-ارتفعت نسبة مستخدمي الإنترنت في السعودية وفي العالم معًا بين بداية الفترة ونهايتها. وكانت النسبة السعودية أعلى من المتوسط العالمي في البداية، ثم أصبح الفارق بينهما أوسع في النهاية.
-
-المغزى: الاتجاه صاعد محليًا وعالميًا، لكن الارتفاع في السعودية كان أكبر، فاتسع الفارق مع المتوسط العالمي.
-
-المصدر: البنك الدولي، مؤشر IT.NET.USER.ZS (تحديث 2026-12-16).</p></details></div></article><article data-t="reel"><div class="media v"><video controls playsinline preload="none" poster="m/a3fa13d3d0/poster.jpg" aria-label="These observations describe the indicator, but do not establish what caused its change."><source src="m/a3fa13d3d0/v.mp4" type="video/mp4"></video><span class="tag r">ريل</span></div><div class="body"><time datetime="2026-12-23">2026-12-23</time><p class="cap">These observations describe the indicator, but do not establish what caused its change.
-
-• UAE 9% (2025)
+المصدر: البنك الدولي، مؤشر IT.NET.USER.ZS (تحديث 2026-12-16).</p><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-5a830fb5b1">مشاركة<span></span></button></div></div></section><section class="scene" id="i-a3fa13d3d0" data-item="a3fa13d3d0" data-a1="#0e1220" data-a2="#599acf" data-tone="dark"><div class="shot"><div class="frame"><video controls playsinline loop preload="none" poster="m/a3fa13d3d0/poster.jpg" aria-label="These observations describe the indicator, but do not establish what caused its change."><source src="m/a3fa13d3d0/v.mp4" type="video/mp4"></video></div></div><div><div class="meta"><span class="chip ">ريل</span><time datetime="2026-12-23">2026-12-23</time></div><h2>These observations describe the indicator, but do not establish what caused its change.</h2><p class="cap">• UAE 9% (2025)
 • World: from 4.4% in 2020 to 25% in 2025
-• Primary source linked at the end of the thread.</p></div></article><article data-t="reel"><div class="media v"><video controls playsinline preload="none" poster="m/33971a754b/poster.jpg" aria-label="History does not repeat, but it explains the present."><source src="m/33971a754b/v.mp4" type="video/mp4"></video><span class="tag r">ريل</span></div><div class="body"><time datetime="2026-12-23">2026-12-23</time><p class="cap">History does not repeat, but it explains the present.
-
-• 1958 — Tokyo Tower, then the world&#x27;s tallest freestanding tower, opened.
+• Primary source linked at the end of the thread.</p><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-a3fa13d3d0">مشاركة<span></span></button></div></div></section><section class="scene" id="i-33971a754b" data-item="33971a754b" data-a1="#0a1923" data-a2="#599fcf" data-tone="dark"><div class="shot"><div class="frame"><video controls playsinline loop preload="none" poster="m/33971a754b/poster.jpg" aria-label="History does not repeat, but it explains the present."><source src="m/33971a754b/v.mp4" type="video/mp4"></video></div></div><div><div class="meta"><span class="chip ">ريل</span><time datetime="2026-12-23">2026-12-23</time></div><h2>History does not repeat, but it explains the present.</h2><p class="cap">• 1958 — Tokyo Tower, then the world&#x27;s tallest freestanding tower, opened.
 • 1979 — Soviet–Afghan War: Soviet Union forces occupy Kabul, the Afghan capital.
 • 1947 — The transistor is first demonstrated at Bell Laboratories.
 • 1986 — Born: Beau Champion, Australian rugby league player
-• Source: Wikipedia, one linked article per item.</p><details><summary>النص كاملًا</summary><p class="full">History does not repeat, but it explains the present.
-
-• 1958 — Tokyo Tower, then the world&#x27;s tallest freestanding tower, opened.
-• 1979 — Soviet–Afghan War: Soviet Union forces occupy Kabul, the Afghan capital.
-• 1947 — The transistor is first demonstrated at Bell Laboratories.
-• 1986 — Born: Beau Champion, Australian rugby league player
-• Source: Wikipedia, one linked article per item.</p></details></div></article><article data-t="reel"><div class="media v"><video controls playsinline preload="none" poster="m/53213924f5/poster.jpg" aria-label="These observations describe the indicator, but do not establish what caused its change."><source src="m/53213924f5/v.mp4" type="video/mp4"></video><span class="tag r">ريل</span></div><div class="body"><time datetime="2026-12-23">2026-12-23</time><p class="cap">These observations describe the indicator, but do not establish what caused its change.
-
-• Oman 1% · Bahrain 0.9% · Kuwait 0.8% · Saudi Arabia 0.6% (2024)
+• Source: Wikipedia, one linked article per item.</p><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-33971a754b">مشاركة<span></span></button></div></div></section><section class="scene" id="i-53213924f5" data-item="53213924f5" data-a1="#0e1220" data-a2="#59c4cf" data-tone="dark"><div class="shot"><div class="frame"><video controls playsinline loop preload="none" poster="m/53213924f5/poster.jpg" aria-label="These observations describe the indicator, but do not establish what caused its change."><source src="m/53213924f5/v.mp4" type="video/mp4"></video></div></div><div><div class="meta"><span class="chip ">ريل</span><time datetime="2026-12-23">2026-12-23</time></div><h2>These observations describe the indicator, but do not establish what caused its change.</h2><p class="cap">• Oman 1% · Bahrain 0.9% · Kuwait 0.8% · Saudi Arabia 0.6% (2024)
 • World: from 4% in 2019 to 3.7% in 2024
 • Kuwait: from 0.9% in 2019 to 0.8% in 2024
-• Primary source linked at the end of the thread.</p><details><summary>النص كاملًا</summary><p class="full">These observations describe the indicator, but do not establish what caused its change.
-
-• Oman 1% · Bahrain 0.9% · Kuwait 0.8% · Saudi Arabia 0.6% (2024)
-• World: from 4% in 2019 to 3.7% in 2024
-• Kuwait: from 0.9% in 2019 to 0.8% in 2024
-• Primary source linked at the end of the thread.</p></details></div></article><article data-t="reel"><div class="media v"><video controls playsinline preload="none" poster="m/b805da7c3e/poster.jpg" aria-label="تصف هذه البيانات المؤشر في الفترة المذكورة؛ ولا تثبت وحدها أسباب تغيره."><source src="m/b805da7c3e/v.mp4" type="video/mp4"></video><span class="tag r">ريل</span></div><div class="body"><time datetime="2026-12-23">2026-12-23</time><p class="cap">تصف هذه البيانات المؤشر في الفترة المذكورة؛ ولا تثبت وحدها أسباب تغيره.
-
-• قطر 110,136 دولار دولي · السعودية 63,051 دولار دولي · البحرين 60,670 دولار دولي · الكويت 48,254 دولار دولي (2025)
+• Primary source linked at the end of the thread.</p><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-53213924f5">مشاركة<span></span></button></div></div></section><section class="scene" id="i-b805da7c3e" data-item="b805da7c3e" data-a1="#0d1221" data-a2="#53bfd4" data-tone="dark"><div class="shot"><div class="frame"><video controls playsinline loop preload="none" poster="m/b805da7c3e/poster.jpg" aria-label="تصف هذه البيانات المؤشر في الفترة المذكورة؛ ولا تثبت وحدها أسباب تغيره."><source src="m/b805da7c3e/v.mp4" type="video/mp4"></video></div></div><div><div class="meta"><span class="chip ">ريل</span><time datetime="2026-12-23">2026-12-23</time></div><h2>تصف هذه البيانات المؤشر في الفترة المذكورة؛ ولا تثبت وحدها أسباب تغيره.</h2><p class="cap">• قطر 110,136 دولار دولي · السعودية 63,051 دولار دولي · البحرين 60,670 دولار دولي · الكويت 48,254 دولار دولي (2025)
 • العالم: من 18,812 دولار دولي في 2020 إلى 21,914 دولار دولي في 2025
 • الكويت: من 49,373 دولار دولي في 2020 إلى 48,254 دولار دولي في 2025
-• الرقم من مصدر أولي موثق، والرابط في آخر السلسلة.</p><details><summary>النص كاملًا</summary><p class="full">تصف هذه البيانات المؤشر في الفترة المذكورة؛ ولا تثبت وحدها أسباب تغيره.
-
-• قطر 110,136 دولار دولي · السعودية 63,051 دولار دولي · البحرين 60,670 دولار دولي · الكويت 48,254 دولار دولي (2025)
-• العالم: من 18,812 دولار دولي في 2020 إلى 21,914 دولار دولي في 2025
-• الكويت: من 49,373 دولار دولي في 2020 إلى 48,254 دولار دولي في 2025
-• الرقم من مصدر أولي موثق، والرابط في آخر السلسلة.</p></details></div></article><article data-t="post"><div class="media"><div class="car"><img src="m/ff5bb76a8d/s1.jpg" alt="التضخم تباطأ… فلماذا لم تنخفض الأسعار؟ — 1" loading="lazy" decoding="async"><img src="m/ff5bb76a8d/s2.jpg" alt="التضخم تباطأ… فلماذا لم تنخفض الأسعار؟ — 2" loading="lazy" decoding="async"></div><span class="count">1 / 2</span><span class="tag r">منشور</span></div><div class="body"><time datetime="2026-12-23">2026-12-23</time><p class="cap">التضخم تباطأ… فلماذا لم تنخفض الأسعار؟
-
-في الإمارات نزل التضخم السنوي من 5.3% في 2022 إلى 1.3% في 2025. لكن هذا يعني أن الأسعار ما زالت ترتفع، فقط ببطء أكبر: مؤشر أسعار المستهلك في 2025 أعلى بنحو 10.1% من مستواه في 2021.
-
+• الرقم من مصدر أولي موثق، والرابط في آخر السلسلة.</p><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-b805da7c3e">مشاركة<span></span></button></div></div></section><section class="scene" id="i-ff5bb76a8d" data-item="ff5bb76a8d" data-a1="#f4ecd9" data-a2="#b7800f" data-tone="light"><div class="shot wide"><div class="frame"><div class="car" tabindex="0" aria-label="التضخم تباطأ… فلماذا لم تنخفض الأسعار؟"><img src="m/ff5bb76a8d/s1.jpg" alt="التضخم تباطأ… فلماذا لم تنخفض الأسعار؟ — 1" loading="lazy" decoding="async"><img src="m/ff5bb76a8d/s2.jpg" alt="التضخم تباطأ… فلماذا لم تنخفض الأسعار؟ — 2" loading="lazy" decoding="async"></div></div><div class="nav2"><button type="button" data-d="p" aria-label="السابق">→</button><span>1 / 2</span><button type="button" data-d="n" aria-label="التالي">←</button></div></div><div><div class="meta"><span class="chip ">منشور</span><time datetime="2026-12-23">2026-12-23</time></div><h2>التضخم تباطأ… فلماذا لم تنخفض الأسعار؟</h2><p class="cap">في الإمارات نزل التضخم السنوي من 5.3% في 2022 إلى 1.3% في 2025. لكن هذا يعني أن الأسعار ما زالت ترتفع، فقط ببطء أكبر: مؤشر أسعار المستهلك في 2025 أعلى بنحو 10.1% من مستواه في 2021.
 والصورة نفسها في الخليج كله: الأسعار اليوم أعلى من 2021 في الدول الست، من 4.5% في البحرين إلى 13.5% في الكويت. البحرين وحدها سجلت تضخماً سالباً طفيفاً في 2025.
-
 المغزى: عودة الأسعار إلى الوراء تحتاج تضخماً سالباً، لا مجرد تضخم أقل.
-
-المصدر: البنك الدولي (عن صندوق النقد الدولي)، تحديث 16 ديسمبر 2026.</p><details><summary>النص كاملًا</summary><p class="full">التضخم تباطأ… فلماذا لم تنخفض الأسعار؟
-
-في الإمارات نزل التضخم السنوي من 5.3% في 2022 إلى 1.3% في 2025. لكن هذا يعني أن الأسعار ما زالت ترتفع، فقط ببطء أكبر: مؤشر أسعار المستهلك في 2025 أعلى بنحو 10.1% من مستواه في 2021.
-
-والصورة نفسها في الخليج كله: الأسعار اليوم أعلى من 2021 في الدول الست، من 4.5% في البحرين إلى 13.5% في الكويت. البحرين وحدها سجلت تضخماً سالباً طفيفاً في 2025.
-
-المغزى: عودة الأسعار إلى الوراء تحتاج تضخماً سالباً، لا مجرد تضخم أقل.
-
-المصدر: البنك الدولي (عن صندوق النقد الدولي)، تحديث 16 ديسمبر 2026.</p></details></div></article><article data-t="post"><div class="media"><div class="car"><img src="m/befd083553/s1.jpg" alt="أيّ دول الخليج أعلى في نسبة سكان المدن؟ — 1" loading="lazy" decoding="async"><img src="m/befd083553/s2.jpg" alt="أيّ دول الخليج أعلى في نسبة سكان المدن؟ — 2" loading="lazy" decoding="async"></div><span class="count">1 / 2</span><span class="tag r">منشور</span></div><div class="body"><time datetime="2026-12-23">2026-12-23</time><p class="cap">أيّ دول الخليج أعلى في نسبة سكان المدن؟
-
-نسبة سكان المدن في 2025:
+المصدر: البنك الدولي (عن صندوق النقد الدولي)، تحديث 16 ديسمبر 2026.</p><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-ff5bb76a8d">مشاركة<span></span></button></div></div></section><section class="scene" id="i-befd083553" data-item="befd083553" data-a1="#f8ebe7" data-a2="#d43d63" data-tone="light"><div class="shot wide"><div class="frame"><div class="car" tabindex="0" aria-label="أيّ دول الخليج أعلى في نسبة سكان المدن؟"><img src="m/befd083553/s1.jpg" alt="أيّ دول الخليج أعلى في نسبة سكان المدن؟ — 1" loading="lazy" decoding="async"><img src="m/befd083553/s2.jpg" alt="أيّ دول الخليج أعلى في نسبة سكان المدن؟ — 2" loading="lazy" decoding="async"></div></div><div class="nav2"><button type="button" data-d="p" aria-label="السابق">→</button><span>1 / 2</span><button type="button" data-d="n" aria-label="التالي">←</button></div></div><div><div class="meta"><span class="chip ">منشور</span><time datetime="2026-12-23">2026-12-23</time></div><h2>أيّ دول الخليج أعلى في نسبة سكان المدن؟</h2><p class="cap">نسبة سكان المدن في 2025:
 الكويت: 100.0%
 البحرين: 100.0%
 قطر: 99.4%
-الإمارات: 86.0%
-السعودية: 84.6%
+الإمارات: 86.0%</p><details><summary>النص كاملًا</summary><p>السعودية: 84.6%
 عُمان: 79.5%
 المتوسط العالمي: 57.8%
-
 تتصدر الكويت والبحرين القائمة، إذ يعيش جميع سكانهما في المدن، وتليهما قطر بفارق ضئيل. أما عُمان فهي الأدنى خليجيًا، لكنها تبقى أعلى بوضوح من المتوسط العالمي.
-
 المغزى: تتفاوت النسب بين دول الخليج، لكنها جميعًا أعلى من المتوسط العالمي.
-
-المصدر: البنك الدولي، مؤشر SP.URB.TOTL.IN.ZS (تحديث 2026-12-16).</p><details><summary>النص كاملًا</summary><p class="full">أيّ دول الخليج أعلى في نسبة سكان المدن؟
-
-نسبة سكان المدن في 2025:
-الكويت: 100.0%
-البحرين: 100.0%
-قطر: 99.4%
-الإمارات: 86.0%
-السعودية: 84.6%
-عُمان: 79.5%
-المتوسط العالمي: 57.8%
-
-تتصدر الكويت والبحرين القائمة، إذ يعيش جميع سكانهما في المدن، وتليهما قطر بفارق ضئيل. أما عُمان فهي الأدنى خليجيًا، لكنها تبقى أعلى بوضوح من المتوسط العالمي.
-
-المغزى: تتفاوت النسب بين دول الخليج، لكنها جميعًا أعلى من المتوسط العالمي.
-
-المصدر: البنك الدولي، مؤشر SP.URB.TOTL.IN.ZS (تحديث 2026-12-16).</p></details></div></article></div></main>
-<footer><div class="wrap">
- <nav aria-label="روابط"><a href="https://factpulselive.github.io/factpulselive/data/ar/">بيانات الدول بالعربية</a><a href="https://factpulselive.github.io/factpulselive/data/en/">Country data in English</a><a href="https://factpulselive.github.io/factpulselive/teachers/">للمعلّمين</a><a href="https://factpulselive.github.io/factpulselive/order/">اطلب تقريرًا</a></nav>
- <p>كل رقم من مصدر رسمي (البنك الدولي والإحصاءات الوطنية) ومذكور في النص. هذه الصفحة لا تحمّل أي سكربت أو خط أو صورة من خارج الموقع.</p>
- <p class="en" lang="en">Every number comes from an official source named in the post. This page loads nothing from outside this site.</p>
-</div></footer>
+المصدر: البنك الدولي، مؤشر SP.URB.TOTL.IN.ZS (تحديث 2026-12-16).</p></details><div class="row"><button type="button" data-k="wow">مدهش <b></b></button><button type="button" data-k="useful">مفيد <b></b></button><button type="button" data-share="i-befd083553">مشاركة<span></span></button></div></div></section></div>
+<section class="band join" id="join" data-a1="#1c0a0f" data-a2="#ff5a6e" data-tone="dark">
+ <div><span class="chip">مجاني · Free</span><h2>رسالة واحدة كل جمعة. لا أكثر.</h2>
+  <ul><li>أقوى ريلز الأسبوع ومنشوراته</li><li>لغز الأسبوع وحل اللغز السابق</li><li>إلغاء بنقرة واحدة من أي رسالة</li></ul>
+  <p class="small en" lang="en">One email every Friday: the week's best films and the new puzzle. Unsubscribe in one click.</p></div>
+ <div><form id="join" autocomplete="on" novalidate>
+   <input name="email" type="email" required autocomplete="email" placeholder="بريدك الإلكتروني · your email" aria-label="البريد الإلكتروني">
+   <span class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></span>
+   <button class="btn p" type="submit">اشترك</button></form>
+  <p class="small"><label><input id="jl" type="checkbox"> أفضّل الرسائل بالإنجليزية · English emails</label></p>
+  <p class="say" id="join-say" aria-live="polite"></p>
+  <p class="small">نحفظ بريدك فقط بعد أن تؤكده من رسالة التحقق، ولا نشاركه مع أحد. لا ملفات تعريف ارتباط ولا تتبّع.</p></div>
+</section>
+<footer><div class="w"><nav aria-label="روابط الموقع"><a href="https://factpulselive.github.io/factpulselive/data/ar/">بيانات الدول بالعربية</a><a href="https://factpulselive.github.io/factpulselive/data/en/">Country data in English</a><a href="https://factpulselive.github.io/factpulselive/teachers/">للمعلّمين</a><a href="https://factpulselive.github.io/factpulselive/order/">اطلب تقريرًا</a></nav>
+<p>كل رقم من مصدر رسمي (البنك الدولي والإحصاءات الوطنية) ومذكور في النص. لا تُحمّل هذه الصفحة أي سكربت أو خط من خارج الموقع.</p>
+<p class="en" lang="en">Every number comes from an official source named in the post. No outside scripts or fonts, no cookies, no tracking.</p></div></footer>
+<img src="https://62-238-11-164.sslip.io/hit?p=/watch/" alt="" width="1" height="1" class="px">
 <script>
 {
-const cards=[...document.querySelectorAll('main article')];
-const btns=[...document.querySelectorAll('.chips button')];
-btns.forEach(b=>b.addEventListener('click',()=>{
- btns.forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));
- const f=b.dataset.f;cards.forEach(c=>{c.hidden=!(f==='all'||c.dataset.t===f)});
-}));
+const API='https://62-238-11-164.sslip.io/pub/';
+const root=document.documentElement;
+const post=(p,b)=>fetch(API+p,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify(b)}).then(r=>r.json());
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData);
+const tone=el=>{if(!el)return;root.style.setProperty('--a1',el.dataset.a1);root.style.setProperty('--a2',el.dataset.a2);root.dataset.tone=el.dataset.tone};
+const scenes=[...document.querySelectorAll('[data-a1]')];
+const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){tone(e.target);const v=e.target.querySelector('.frame video');if(v&&!calm){v.muted=true;v.play().catch(()=>{})}}else{const v=e.target.querySelector('video');if(v)v.pause()}}},{rootMargin:'-45% 0px -45% 0px',threshold:0});   /* the scene crossing the middle of the screen leads, however tall it is */
+scenes.forEach(s=>io.observe(s));
 const vids=[...document.querySelectorAll('video')];
 vids.forEach(v=>v.addEventListener('play',()=>vids.forEach(o=>{if(o!==v)o.pause()})));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)e.target.pause()}),{threshold:.25});
-vids.forEach(v=>io.observe(v));
-const hero=document.querySelector('.phone video');
-if(hero&&!matchMedia('(prefers-reduced-motion: reduce)').matches){hero.muted=true;hero.play().catch(()=>{})}
-document.querySelectorAll('.car').forEach(c=>{const n=c.parentElement.querySelector('.count');if(!n)return;const t=c.children.length;
- c.addEventListener('scroll',()=>{n.textContent=(Math.round(c.scrollLeft/c.clientWidth)+1)+' / '+t},{passive:true})});
+document.querySelectorAll('.shot').forEach(s=>{const c=s.querySelector('.car');if(!c)return;const n=s.querySelector('.nav2 span'),t=c.children.length;
+ const go=d=>c.scrollBy({left:d*c.clientWidth,behavior:calm?'auto':'smooth'});
+ s.querySelector('[data-d=p]').addEventListener('click',()=>go(-1));s.querySelector('[data-d=n]').addEventListener('click',()=>go(1));
+ c.addEventListener('scroll',()=>{n.textContent=(Math.round(c.scrollLeft/c.clientWidth)+1)+' / '+t},{passive:true});
+ c.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)})});
+let mine={};try{mine=JSON.parse(localStorage.getItem('pulse_r')||'{}')}catch(e){}
+const paint=(id,c)=>document.querySelectorAll('[data-item="'+id+'"] button[data-k]').forEach(b=>{const k=b.dataset.k;b.querySelector('b').textContent=c&&c[k]?c[k]:'';b.setAttribute('aria-pressed',mine[id+k]?'true':'false')});
+fetch(API+'counts').then(r=>r.json()).then(d=>{document.querySelectorAll('[data-item]').forEach(x=>paint(x.dataset.item,(d.items||{})[x.dataset.item]))}).catch(()=>{});
+document.querySelectorAll('[data-item] button[data-k]').forEach(b=>b.addEventListener('click',()=>{const id=b.closest('[data-item]').dataset.item,k=b.dataset.k;if(mine[id+k])return;
+ mine[id+k]=1;try{localStorage.setItem('pulse_r',JSON.stringify(mine))}catch(e){}
+ post('react',{item:id,kind:k}).then(r=>{if(r.ok)paint(id,r.counts)}).catch(()=>{})}));
+document.querySelectorAll('button[data-share]').forEach(b=>b.addEventListener('click',async()=>{const url=location.origin+location.pathname+'#'+b.dataset.share;
+ try{if(navigator.share){await navigator.share({title:document.title,url})}else{await navigator.clipboard.writeText(url);b.lastChild.textContent=' نُسخ الرابط'}}catch(e){}}));
+const pz=document.getElementById('pz');
+if(pz){let tries=0;const say=document.getElementById('pz-say');
+ pz.addEventListener('submit',e=>{e.preventDefault();const a=pz.answer.value.trim();if(!a)return;say.dataset.s='wait';say.textContent='…';
+  post('play',{n:+pz.dataset.n,answer:a,tries}).then(r=>{tries++;say.dataset.s='';say.textContent=r.text||'حاول بعد قليل · Try again shortly'}).catch(()=>{say.textContent='تعذّر الاتصال، حاول بعد قليل · Could not connect'})})}
+const jf=document.getElementById('join');
+if(jf){const say=document.getElementById('join-say');
+ jf.addEventListener('submit',e=>{e.preventDefault();say.dataset.s='wait';say.textContent='…';
+  post('join',{email:jf.email.value,lang:document.getElementById('jl').checked?'en':'ar',hp:jf.website.value}).then(r=>{say.dataset.s='';
+   say.textContent=r.ok?(r.already?'أنت مشترك بالفعل ✓ · Already subscribed':'تحقق من بريدك واضغط رابط التأكيد ✓ · Check your inbox to confirm'):(r.error==='bad_email'?'اكتب بريدًا صحيحًا · Enter a valid email':'حاول بعد قليل · Try again shortly');
+   if(r.ok)jf.reset()}).catch(()=>{say.textContent='تعذّر الاتصال، حاول بعد قليل · Could not connect'})})}
 }
 </script>
 </body>
