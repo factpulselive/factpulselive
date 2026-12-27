@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://62-238-11-164.sslip.io; media-src 'self'; font-src 'self'; style-src 'sha256-uxeDwxJg9rVlYWIDIgJStxhRsIMMrTsCkYpA4kVYdcE='; script-src 'sha256-NHvcKwgkQGhASk8SJ3946C7OR6OsZZZsaFqbsYdp4T4=' 'sha256-AnYmiKJKwmXCj5VuwY70lrNkc/0WMv3t5DBjfzql9XE='; connect-src https://62-238-11-164.sslip.io; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://62-238-11-164.sslip.io; media-src 'self'; font-src 'self'; style-src 'sha256-uxeDwxJg9rVlYWIDIgJStxhRsIMMrTsCkYpA4kVYdcE='; script-src 'sha256-iddzT2YZUFco3ChV7UFbhdoYu+BBcKWYr22QRkp3sHY=' 'sha256-AnYmiKJKwmXCj5VuwY70lrNkc/0WMv3t5DBjfzql9XE='; connect-src https://62-238-11-164.sslip.io; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Pulse — نبض العالم بالأرقام</title>
 <meta name="description" content="أفلام بيانات قصيرة من مصادر رسمية: البنك الدولي والإحصاءات الوطنية. تُشاهد في المتصفح بلا حساب. Short data films from official sources, no account needed.">
@@ -347,7 +347,7 @@ if(cv&&cv.getContext){const ctx=cv.getContext('2d');let W=0,H=0,R=0,dpr=1;const 
  document.addEventListener('visibilitychange',()=>{const was=run;run=!document.hidden;if(run&&!was)requestAnimationFrame(frame)})}
 
 /* day / night */
-const root=document.documentElement;
+const root=document.documentElement;document.querySelectorAll('.tgl').forEach(b=>b.setAttribute('aria-label',root.dataset.theme==='light'?'الوضع الليلي':'الوضع النهاري'));
 $$('.tgl').forEach(b=>b.addEventListener('click',()=>{const t=root.dataset.theme==='light'?'dark':'light';root.dataset.theme=t;try{localStorage.setItem('pulse_theme',t)}catch(e){}
  b.setAttribute('aria-label',t==='light'?'الوضع الليلي':'الوضع النهاري');const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='light'?'#f5f7fb':'#04060b'}));
 /* today: occasions, weather, currencies, indices (GET /pub/live, drawn with textContent only) */
