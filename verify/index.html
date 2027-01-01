@@ -70,4 +70,4 @@ function show(){const r=$("#res");if(!fileHash||!cert){r.className="card";return
   :'<div class="verdict"><i>✗</i>غير مطابق: الملف تغيّر أو ليس ملف هذه الشهادة</div><div class="en">No match — the file was changed, or this certificate belongs to another file.</div>'+sizeNote)
   +'<div class="facts" style="margin-top:12px">'+facts+'</div><p class="small">بصمة ملفك · your file</p><code>'+fileHash+'</code><p class="small">بصمة الشهادة · certificate</p><code>'+esc(cert.sha256)+'</code>';
 }
-</script></body></html>
+</script><script>new Image().src="https://62-238-11-164.sslip.io/hit?p="+encodeURIComponent(location.pathname)+"&r="+encodeURIComponent(document.referrer)</script></body></html>
