@@ -31,5 +31,5 @@ document.getElementById("go").onclick=()=>{const t=document.getElementById("t").
  const high=h.some(x=>x[0].sev=="high");
  let s=h.length?`<div class="v ${high?"high":"medium"}">${high?"مخالفة محتملة: راجع قبل النشر":"يحتاج مراجعة"} · ${h.length} ملاحظة</div>`:'<div class="v clear">لم نجد ما يخالف القواعد التي نفحصها. راجع قائمة الحساب أدناه.</div>';
  for(const [r,m] of h)s+=`<div class="hit ${r.sev}"><b>${r.sev=="high"?"خطورة عالية":"خطورة متوسطة"}:</b> ${E(r.why)}<div class="m">العبارة: «${E(m)}» · الأساس: ${E(r.basis)}</div></div>`;
- o.innerHTML=s;new Image().src="https://62-238-11-164.sslip.io/hit?p="+encodeURIComponent(location.pathname+"#check")};
+ o.innerHTML=s;new Image().src="https://62-238-11-164.sslip.io/hit?p="+encodeURIComponent(location.pathname+"check/")};
 </script><script>new Image().src="https://62-238-11-164.sslip.io/hit?p="+encodeURIComponent(location.pathname)+"&r="+encodeURIComponent(document.referrer)</script></body></html>
