@@ -1,0 +1,35 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>هل إعلان عيادتك مطابق؟ فحص مجاني لإعلانات العيادات في الكويت · FactPulse Live</title>
+<meta name="description" content="أداة مجانية: الصق نص إعلان عيادتك واعرف ما قد يخالف قواعد الإعلان الطبي في الكويت (الأسعار، الوعود بالنتائج، قبل وبعد، شهادات المرضى). لا يغادر النص جهازك.">
+<link rel="canonical" href="https://factpulselive.github.io/factpulselive/tool/clinic/">
+<style>
+body{font-family:-apple-system,"Segoe UI",Tahoma,sans-serif;background:#f8f4ec;color:#16181d;margin:0;padding:22px;max-width:860px;margin-inline:auto;line-height:1.8}
+h1{font-size:26px;margin:4px 0}.sub{color:#6b6457;font-size:15px}
+.card{background:#fff;border-radius:16px;padding:18px;box-shadow:0 6px 18px #3a2f1a12;margin:14px 0}
+textarea{width:100%;box-sizing:border-box;min-height:150px;font:inherit;padding:12px;border:1px solid #d9cfbb;border-radius:12px}
+button,.cta{display:inline-block;background:#1d4a45;color:#fff;border:0;border-radius:12px;padding:11px 22px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;margin-top:10px}
+.v{font-weight:700;font-size:19px;padding:12px;border-radius:12px;margin:8px 0}.high{background:#fbe3df;color:#8a2a1c}.medium{background:#fbf0d6;color:#7a5a12}.clear{background:#e2f1e6;color:#1f5a33}
+.hit{border-inline-start:4px solid #c9a44c;padding:6px 12px;margin:10px 0}.hit.high{border-color:#b8412f;background:none;color:inherit}.hit .m{color:#6b6457;font-size:14px}
+.note{color:#6b6457;font-size:13px}
+</style></head><body>
+<p class="sub">FactPulse Live · أداة مجانية</p>
+<h1>هل إعلان عيادتك مطابق لقواعد الإعلان الطبي؟</h1>
+<p class="sub">الصق نص المنشور أو الإعلان كما هو. الفحص يجري في متصفحك، ولا يُرسل النص إلى أي مكان.</p>
+<div class="card"><textarea id="t" placeholder="مثال: خصم 30% على تنظيف الأسنان بـ 15 د.ك فقط! نتائج مضمونة"></textarea>
+<button id="go">افحص الإعلان</button><div id="out"></div></div>
+<div class="card"><b>قبل أي إعلان، تأكد من حسابك:</b><ul><li>اسم المنشأة ظاهر في الملف التعريفي</li><li>رقم ترخيص وزارة الصحة في الملف التعريفي</li><li>العنوان ووسيلة التواصل في الملف التعريفي</li><li>حساب رسمي واحد لكل منصة</li><li>ترخيص الإعلان قبل أي منشور ممول أو يذكر سعرًا</li></ul></div>
+<div class="card"><b>تريد مراجعة كاملة لحساب عيادتك؟</b> نراجع منشوراتك العامة مقابل هذه القواعد ونقترح صيغًا بديلة مطابقة، دون أي بيانات مرضى.
+<br><a class="cta" href="https://wa.me/17794000049?text=%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%A7%D9%85%D8%AA%D8%AB%D8%A7%D9%84">اطلب المراجعة عبر واتساب</a></div>
+<p class="note">أداة فحص أولي، وليست استشارة قانونية. القواعد مأخوذة من ملخصات منشورة للقرار الوزاري 87/2023 ومن ممارسات الإعلان الطبي الخليجية، وكل قاعدة تذكر أساسها. تأكد من إدارة التراخيص الصحية في وزارة الصحة قبل النشر.</p>
+<script>
+const R=[{"id": "price", "re": "(\\d+\\s*(د\\.?ك|دينار|kwd|kd)(?![\\p{L}\\p{N}]))|(السعر|سعر|price)|(خصم|عرض|تخفيض|discount|offer|% off)", "sev": "high", "why": "يذكر سعرًا أو خصمًا أو عرضًا. تفيد ملخصات القرار الوزاري 87/2023 بأن الإعلان عن الأسعار دون ترخيص من وزارة الصحة محظور.", "basis": "قرار وزارة الصحة 87/2023 (من ملخصات منشورة، لا من النص الرسمي)"}, {"id": "guarantee", "re": "(مضمون|نضمن|ضمان|guarantee|100\\s*%|١٠٠٪|نهائي[اًا]?|permanent(ly)?|بدون ألم|painless|cures?|يشفي|علاج نهائي)", "sev": "high", "why": "يَعِد بنتيجة مضمونة أو دائمة أو «بدون ألم». الإعلان الطبي لا يَعِد بنتائج.", "basis": "ممارسة شائعة في معايير الإعلان الطبي الخليجية — تحقّق منها للكويت"}, {"id": "superlative", "re": "((ال)?أفضل|الأول في|رقم 1|رقم ١|best|#1|number one|no\\.? ?1|أمهر)", "sev": "medium", "why": "ادعاء تفضيل («الأفضل»، «رقم 1») لا يمكن إثباته.", "basis": "ممارسة شائعة في معايير الإعلان الطبي الخليجية — تحقّق منها للكويت"}, {"id": "before_after", "re": "(قبل\\s*(و|/)\\s*بعد|before\\s*(&|and|/)\\s*after)", "sev": "medium", "why": "صور قبل وبعد تحتاج عادةً موافقة مكتوبة من المريض، وهي مقيّدة في معايير الإعلان الطبي الخليجية.", "basis": "ممارسة شائعة في معايير الإعلان الطبي الخليجية — تحقّق منها للكويت"}, {"id": "testimonial", "re": "(تجربة (مريض|مريضة|عميل)|قال(ت)? (المريض|المريضة)|testimonial|patient review|شهادة مريض)", "sev": "medium", "why": "شهادة مريض تحتاج موافقة مكتوبة، وكثيرًا ما تكون مقيّدة.", "basis": "ممارسة شائعة في معايير الإعلان الطبي الخليجية — تحقّق منها للكويت"}, {"id": "patient_data", "re": "(اسم المريض|ملف المريض|patient name|medical record|رقم الملف|civil id|الرقم المدني)", "sev": "high", "why": "قد يكشف هوية مريض أو بياناته. لا تُنشر أبدًا.", "basis": "حماية خصوصية المرضى"}, {"id": "drug_promo", "re": "(بوتوكس|botox|فيلر|filler|مضاد حيوي|antibiotic|prescription|وصفة)", "sev": "medium", "why": "يروّج لدواء أو منتج حقن تجميلي؛ تفيد التقارير بأن إعلانها يحتاج ترخيصًا مسبقًا من وزارة الصحة.", "basis": "MOH 2025 decision (number unverified) (غير متحقق)"}];
+const E=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
+document.getElementById("go").onclick=()=>{const t=document.getElementById("t").value.slice(0,5000),o=document.getElementById("out");
+ if(!t.trim()){o.innerHTML="";return}
+ const h=[];for(const r of R){const m=t.match(new RegExp(r.re,"iu"));if(m)h.push([r,m[0]])}
+ const high=h.some(x=>x[0].sev=="high");
+ let s=h.length?`<div class="v ${high?"high":"medium"}">${high?"مخالفة محتملة: راجع قبل النشر":"يحتاج مراجعة"} · ${h.length} ملاحظة</div>`:'<div class="v clear">لم نجد ما يخالف القواعد التي نفحصها. راجع قائمة الحساب أدناه.</div>';
+ for(const [r,m] of h)s+=`<div class="hit ${r.sev}"><b>${r.sev=="high"?"خطورة عالية":"خطورة متوسطة"}:</b> ${E(r.why)}<div class="m">العبارة: «${E(m)}» · الأساس: ${E(r.basis)}</div></div>`;
+ o.innerHTML=s;new Image().src="https://62-238-11-164.sslip.io/hit?p="+encodeURIComponent(location.pathname+"#check")};
+</script><script>new Image().src="https://62-238-11-164.sslip.io/hit?p="+encodeURIComponent(location.pathname)+"&r="+encodeURIComponent(document.referrer)</script></body></html>
